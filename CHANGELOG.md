@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-11-19 — Record interview 418 corrections and their sources
+
+- Added entries 133–137 with user-confirmed wording and original segment times. The alliance passage at 01:05:28 records the full phrase containing 反而.
+- Added 102 context-supported entries (138–239) covering interview 418. Examples include 印第安纳波利斯 in the city-building comparison and 杨洁篪 in the foreign-language training example.
+
 ### 2026-11-11 — Make contextual restoration a proofreading default
 
 - Made proactive repair of recoverable ASR damage explicit in Medium and Heavy; missing audio or uncertain exact wording alone no longer sends routine inference back to the user.

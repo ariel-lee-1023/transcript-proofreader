@@ -16,14 +16,14 @@
     "references/reference-hill-king-oral-history.md",
     "references/reference-saller-editorial-relations.md"
   ],
-  "experience_rows": 132,
+  "experience_rows": 239,
   "discovery": ".agents/skills/transcript-proofreader",
   "runtime_sha256": {
     "SKILL.md": "42a089c56a800aeda57c20677d6adc4501026cf31b7ce166ad617790fc3d18b7",
     "references/reference-einsohn-copyediting.md": "64aa670c2fc6e3f155dca2c4cacf5ccc519cdac19bac4997afd7702ed1aac41b",
     "references/reference-hill-king-oral-history.md": "f1b7ea8c94c86c71dbf3b250ad0b378ad4c657b2bdfb6749122d26026fc9ca8b",
     "references/reference-saller-editorial-relations.md": "68bc4156ff122061d5ca545c852f605149492d145b8acbcc412a53c0ffd68c21",
-    "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "924d55cfe695801b40dfa5e59e0cb4c47e17164c4893abedb8220bf50f64e1ce"
+    "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "aef42dd770bcfcc01c29ac5306e7d8b443726133d95fd47738e3cf8043ae72bc"
   },
   "upstream_status": "user_requested_layout_exception",
   "scans": {
@@ -32,7 +32,7 @@
     "experience": []
   },
   "behavioral_acceptance": "unrun",
-  "validator_sha256": "e595a159427549943b71c33ef866eb8c7f861c35ad2d79498b8a584d740f96d6",
+  "validator_sha256": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022",
   "upstream_raw": {
     "errors": [
       "references/ariel-experience-based-speaker-patterns/ — references/ holds one flat reference file per book; no per-book folders"
@@ -52,10 +52,14 @@
       "master_body_tokens": 4093,
       "master_budget": 3875,
       "master_capabilities": 7,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
       "references": {
         "reference-einsohn-copyediting.md": {
           "tokens": 6333,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 15,
@@ -63,7 +67,9 @@
         },
         "reference-hill-king-oral-history.md": {
           "tokens": 3259,
+          "guideline": 19500,
           "cap": 19500,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "technical",
           "sections": 4,
@@ -71,7 +77,9 @@
         },
         "reference-saller-editorial-relations.md": {
           "tokens": 5016,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 11,

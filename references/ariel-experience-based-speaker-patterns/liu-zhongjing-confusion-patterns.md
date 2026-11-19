@@ -7,7 +7,7 @@ description: Ariel Lee's experience-based candidate readings and terminology for
 
 **Compiled from experience by: Ariel Lee.** The user confirmed this attribution on 2026-10-30. This is Ariel Lee's own proofreading experience summary, not a book by Liu Zhongjing, not his authored guidance or endorsement, and not material derived from the three editorial books.
 
-**Revision:** 2026-11-11 (interview 417 user feedback and contextual repairs). Existing entries 1–80 retain their IDs and candidate pairs; entries 81–125 record user-confirmed text corrections, and 126–132 record separate provisional contextual repairs.
+**Revision:** 2026-11-19. Entries 1–80 retain their IDs and candidate pairs. Interview 417 user confirmations occupy entries 81–125 and its provisional contextual repairs occupy 126–132. Entries 133–137 record user-confirmed readings from interview 418. Entries 138–239 record further corrections supported by context.
 
 **Evidence status:** The previous header recorded a 2026-07-01 version, 2026-07-13 additions from interview 398, user-reviewed confidence labels, and later 军化 / 军阀 and 之纳粹 / 支纳粹 additions. That history is preserved as a prior annotation, not independently revalidated here. The underlying audio, per-occurrence corrections, recurrence counts and calibration data were not supplied in this repository maintenance run. “High-frequency,” “high confidence” and “standard” in inherited entries therefore describe prior experience or terminology preferences; they are not measured probabilities, universal standards or proof about a new occurrence.
 
@@ -193,6 +193,127 @@ After the item-by-item corrections, the user explicitly requested meaningful con
 | 130 | 全球资本主义统一 | 全球资本主义的中心 | quán qiú zī běn zhǔ yì tǒng yī → quán qiú zī běn zhǔ yì de zhōng xīn | 伦敦城、美国经济与金融体系 | 语义修复候选，非同音；用户允许上下文修复不等于确认中心一词。 |
 | 131 | 所独有的高 | 所独有的高风险 | suǒ dú yǒu de gāo → suǒ dú yǒu de gāo fēng xiǎn | 此前讨论金融自由化的危机 | 由危机话题补足残句，风险未在此残片中转录出来，须在编辑说明中标明推定。 |
 | 132 | 80后的信息 | 80年代的情形 | bā líng hòu de xìn xī → bā shí nián dài de qíng xíng | 前后两次明确80年代，回顾电视与科技投资 | 年代由同段重复约束；情形仍是候选，勿把所有80后人口话题改成年代。 |
+
+## Interview 418 user-confirmed readings — 2026-11-19
+
+The user supplied readings 01–04 against the numbered replay list and a fifth correction by time range. Times below are the starts of the original transcript segments. Each confirmation applies to the quoted occurrence.
+
+| # | Observed / Possible Error Form | Candidate / Recorded Form | Approx. Pinyin: observed → candidate | Case context | Disambiguation Guidance |
+|---|---|---|---|---|---|
+| 133 | 格雷 | 格兰特 | gé léi → gé lán tè | 00:17:21，西进运动与移民整合 | 用户确认「像格兰特以后的西进运动时代」中的姓名。 |
+| 134 | 谈不离职 | 坦慕尼社 | tán bù lí zhí → tǎn mù ní shè | 00:19:32，1840年前后老纽约人眼中的爱尔兰移民 | 「坦慕尼社的外来人」中的专名由用户给定，保留「慕」字。 |
+| 135 | 新党 | 新英格兰 | xīn dǎng → xīn yīng gé lán | 00:29:22，提到纽约后再次说到民主党 | 用户确认紧接「民主党」之前的地名。其他语境中的「新党」也可以是政党名称。 |
+| 136 | 王磬 | 王谢门第 | wáng qìng → wáng xiè mén dì | 01:10:57，国民党地方派系崛起与党纪失灵 | 对应「原先王谢门第的衰弱」。用户确认的是门第称谓。 |
+| 137 | 跟华杉共产党结成联盟 | 反而跟共产党结成联盟 | gēn huá shān gòng chǎn dǎng jié chéng lián méng → fǎn ér gēn gòng chǎn dǎng jié chéng lián méng | 01:05:28，比较冷战时期与后来国民党的结盟选择 | 用户确认整段转折「反而跟……」。第100条「华杉 → 黄俄」出自另一次访谈，须按两处各自的句意判断。 |
+
+## Interview 418 corrections supported by context
+
+These entries record editorial readings from the November 18 interview. The speaker and time refer to the start of the original transcript segment. The notes give the evidence for each reading, including repeated wording in the same interview, parallels in earlier interviews, or an identifiable name in context. The five readings supplied by the user appear separately in entries 133–137.
+
+| # | Observed / Possible Error Form | Candidate / Recorded Form | Approx. Pinyin: observed → candidate | Speaker and segment start | Disambiguation Guidance |
+|---|---|---|---|---|---|
+| 138 | 会打的执行长 | 辉达的执行长 | huì dǎ de zhí xíng zhǎng → huī dá de zhí xíng zhǎng | 主持人，00:00:14 | 主持人开场点出公司与执行长，随后两次明确提到黄仁勋及美国AI产业。 |
+| 139 | 访问去 / 黄仁宇 | 黄仁勋 | fǎng wèn qù / huáng rén yǔ → huáng rén xūn | 主持人，00:00:14、01:33:06 | 开场数次点名辉达执行长黄仁勋。主持人临近收尾时回到同一件事，下一段又直呼其名。黄仁宇也是真实姓名。 |
+| 140 | 黄色 | 黄乐 | huáng sè → huáng lè | 主持人，00:00:40 | 主持人谈其推文中的具体人物，前一版核对同一事件报道中的姓名；只取姓名写法。 |
+| 141 | 地方大学 | 地方大选 | dì fāng dà xué → dì fāng dà xuǎn | 主持人，00:01:26 | 主持人说只剩两周，随即点出台北市长选举、第20段再说地方选举。 |
+| 142 | 沈博阳 | 沈伯洋 | shěn bó yáng → shěn bó yáng | 主持人，00:01:29 | 主持人谈台北市长选举、竞选总部和受访者，姓名同音，原录第16、17、19段重现。 |
+| 143 | 财产 | 蔡康永 | cái chǎn → cài kāng yǒng | 主持人，00:01:40 | 主持人说到沈伯洋竞选总部露面的公众人物，先前核对的到场报道列名蔡康永；据事件定位。 |
+| 144 | 遭到抗 | 赵少康 | zāo dào kàng → zhào shào kāng | 主持人，00:01:55 | 主持人描述深蓝意见领袖在自己的节目中专访沈伯洋，姓和名字末音可供交叉辨人。 |
+| 145 | 沙丘里根体制 | 撒切尔、里根体制 | shā qiū lǐ gēn tǐ zhì → sā qiè ěr lǐ gēn tǐ zhì | 刘仲敬，00:02:47 | 讲冷战末的金融自由化，与里根并列的是撒切尔；这是第117条以外的误形。 |
+| 146 | 科技馆 | 科技管制 | kē jì guǎn → kē jì guǎn zhì | 刘仲敬，00:04:03 | 拜登时期「小院高墙」和限制对华出售技术的政策，与贸易战、关税战并列。 |
+| 147 | 选举的有效性 | 选举的有限性 | xuǎn jǔ de yǒu xiào xìng → xuǎn jǔ de yǒu xiàn xìng | 刘仲敬，00:05:35 | 下一段直接解释「选举能改变东西是非常有限的」，可据此辨「效、限」。 |
+| 148 | 斗不过这一家 | 斗不过政治家 | dòu bú guò zhè yì jiā → dòu bú guò zhèng zhì jiā | 刘仲敬，00:08:49 | 主语是专业情报官，下一段立即点出政治家跳出来，要提前动用个案。 |
+| 149 | 专业新闻官 | 专业情报官 | zhuān yè xīn wén guān → zhuān yè qíng bào guān | 刘仲敬，00:09:04 | 第63段明确说专业情报官，讨论长期追踪和政治家提前动用案件的矛盾。 |
+| 150 | 郑家 | 政治家 | zhèng jiā → zhèng zhì jiā | 刘仲敬，00:09:04 | 同段以专业人员的眼光批评只关心短期利益的人，第64段直称政治家。 |
+| 151 | 四大臣 | 《是，大臣》 | sì dà chén → shì dà chén | 刘仲敬，00:11:14 | 先问一部讽刺电视剧的片名，随后提起剧中人物汉弗莱爵士。片名可由人物识别。 |
+| 152 | 克里斯特提莱西 | 克里斯汀·基勒 | kè lǐ sī tè tí lái xī → kè lǐ sī tīng jī lè | 刘仲敬，00:13:40 | 以英国普罗富莫事件比拟新闻，紧邻下一人名和保守党政府；可据英国议会史料识别。 |
+| 153 | 麦克米的那 | 麦克米伦的 | mài kè mǐ de nà → mài kè mǐ lún de | 刘仲敬，00:13:40 | 讲克里斯汀·基勒事件牵涉的英国保守党政府，首相姓Macmillan。 |
+| 154 | 林七 | 007 | lín qī → líng líng qī | 刘仲敬，00:14:00 | 前一段明确说「007电影」，随后描述同一系列片中全身涂金的女子，原词本段出现两次。 |
+| 155 | 白旭达 | 白区党 | bái xù dá → bái qū dǎng | 刘仲敬，00:14:21 | 与黄仁勋并列，后文多次直称白区党。 |
+| 156 | 依然采朝 | 婴儿潮 | yī rán cǎi cháo → yīng ér cháo | 刘仲敬，00:15:56 | 美国代际整合的上下文，前面第115段已直称「婴儿潮的50年代」。 |
+| 157 | 袭击运动 | 西进运动 | xí jī yùn dòng → xī jìn yùn dòng | 刘仲敬，00:17:21 | 格兰特以后的美国人口整合、爱尔兰移民是背景；人名由用户另行定为格兰特。 |
+| 158 | 生存国家 | 深层国家 | shēng cún guó jiā → shēn céng guó jiā | 刘仲敬，00:19:26、01:08:23 | 纽约警察局段和台湾政治段都有「深层国家」的清楚复现；这两处都在讲非正式权力。 |
+| 159 | 封面保护 | 封建把头 | fēng miàn bǎo hù → fēng jiàn bǎ tóu | 刘仲敬，00:19:40 | 谈爱尔兰人在纽约警界的权力，第149段说意大利人会遭到爱尔兰封建把头打击。 |
+| 160 | 国内墙 | 柏林墙 | guó nèi qiáng → bó lín qiáng | 刘仲敬，00:22:33 | 第154段明说「柏林墙倒塌以后进来的新人」，下一段所提的1989年与之对应。 |
+| 161 | 亚历山大 | 亚利桑那 | yà lì shān dà → yà lì sāng nà | 刘仲敬，00:22:59 | 谈与德克萨斯并列的西南部农业州，第185段重复列出亚利桑那、新墨西哥和德克萨斯。 |
+| 162 | 民主党主 | 民主党州 | mín zhǔ dǎng zhǔ → mín zhǔ dǎng zhōu | 刘仲敬，00:23:10 | 谈加州的政党归属和该州农场主的投票传统，所指是州。 |
+| 163 | 最有钱的农产品 | 最有钱的农场主 | zuì yǒu qián de nóng chǎn pǐn → zuì yǒu qián de nóng chǎng zhǔ | 刘仲敬，00:23:18 | 下两段说明这些人把农产品空运到全国且是共和党的铁票；其中「农场主」也直接出现。 |
+| 164 | 云南的玻璃市 | 印第安纳波利斯 | yún nán de bō li shì → yìn dì ān nà bō lì sī | 刘仲敬，00:23:45 | 与西雅图并举，以大规模城市建设为例；2024年1月29日同一讲者谈建楼修路时曾点名印第安纳波利斯。 |
+| 165 | 利益不搭建 | 利益不搭界 | lì yì bù dā jiàn → lì yì bù dā jiè | 刘仲敬，00:24:17 | 下句解释再工业化对这批农场主和资本家没有好处，指两者利益不相干。 |
+| 166 | 爱尔兰和伊斯兰 | 爱尔兰人和意大利人 | ài ěr lán hé yī sī lán → ài ěr lán rén hé yì dà lì rén | 刘仲敬，00:25:31 | 第179段明确并举「意大利人和爱尔兰人」，这里再次用这两群移民与墨西哥天主教徒比较。 |
+| 167 | 基尼奇原则 | 金里奇原则 | jī ní qí yuán zé → jīn lǐ qí yuán zé | 刘仲敬，00:25:43 | 共和党1994年后的路线、家庭与社区、争取保守天主教选民在第176–182段连续出现。前两段的简称单独出现时难以定读。 |
+| 168 | 南强三州 / 南墙三州 | 蓝墙三州 | nán qiáng sān zhōu → lán qiáng sān zhōu | 刘仲敬，00:27:33、00:28:40 | 讨论拜登夺回的州，两处都在讲同一组选票，且点出宾夕法尼亚。 |
+| 169 | 哈吉斯 | 哈里斯 | hā jí sī → hā lǐ sī | 刘仲敬，00:28:00 | 同一句先说「川普能够打败哈里斯」，第211段又现相同误形；第360段谈布什对手，须另辨。 |
+| 170 | 托尔维尔 | 托克维尔 | tuō ěr wéi ěr → tuō kè wéi ěr | 刘仲敬，00:33:15 | 讲者以民主群众和善于计算的贵族作对照，引用托克维尔；两种人名仅差一个音节。 |
+| 171 | 排法 / 滑排滑 | 排华 | pái fǎ / huá pái huá → pái huá | 刘仲敬，00:33:59、00:47:42 | 同一论点在第237、320段直接使用「排华」。 |
+| 172 | 张述正 | 张居正 | zhāng shù zhèng → zhāng jū zhèng | 刘仲敬，00:36:11 | 父死后留任、科道人员出面的是张居正，第259、260、285段明写全名。 |
+| 173 | 献首相于不义 | 陷首相于不义 | xiàn shǒu xiàng yú bú yì → xiàn shǒu xiàng yú bú yì | 刘仲敬，00:36:28 | 借守丧与留任批评其亲信，句式是「陷人于不义」。 |
+| 174 | 检出语义 | 剪除羽翼 | jiǎn chū yǔ yì → jiǎn chú yǔ yì | 刘仲敬，00:37:41 | 第255段已明说「试探性的剪除羽翼」；此句再解释先打击目标的亲信。 |
+| 175 | 讲电视 | 蒋介石 | jiǎng diàn shì → jiǎng jiè shí | 刘仲敬，00:38:34 | 第265、273段已点名蒋介石，随后「直接跟你……」指向同一人；不借此补其后的谓语。 |
+| 176 | 大明组织 | 大明祖制 | dà míng zǔ zhī → dà míng zǔ zhì | 刘仲敬，00:39:23 | 说张居正处置科道人员，前文讲大明朝的行政监察惯例，此处与忠谏传统并列。 |
+| 177 | 一下被女王 / 伊莎贝亚女王 / 下比亚女王 | 伊莎贝拉女王 | yí xià bèi nǚ wáng / yī shā bèi yà nǚ wáng / xià bǐ yà nǚ wáng → yī shā bèi lā nǚ wáng | 刘仲敬，00:41:22、00:43:24、00:45:39 | 与费尔南多并列，讨论西班牙王室、格拉纳达与收复失地。几处回指同一位女王。 |
+| 178 | 培南国王 | 费尔南多国王 | péi nán guó wáng → fèi ěr nán duō guó wáng | 刘仲敬，00:41:22 | 与伊莎贝拉女王并举，背景为西班牙收复失地和格拉纳达，是识别人物的依据。 |
+| 179 | 天主教圣诞 | 天主教圣战 | tiān zhǔ jiào shèng dàn → tiān zhǔ jiào shèng zhàn | 刘仲敬，00:41:30 | 说以武力反击征服者、收复失地，后文又提十字军。节庆语境可保留「圣诞」。 |
+| 180 | 同一语 | 同义语 | tóng yī yǔ → tóng yì yǔ | 刘仲敬，00:41:42 | 说「西班牙人」和「天主教徒」两种称呼意义相通，下一段继续讲宗教认同。 |
+| 181 | 厉害 | 利害 | lì hai → lì hài | 刘仲敬，00:43:42 | 身份认同超越经济得失，下一句说不惜损失技术、资本。 |
+| 182 | 弥勒 | 米勒 | mí lè → mǐ lè | 刘仲敬，00:45:18 | 川普任用白宫幕僚的话题中指米勒。用人情境和白宫任命资料支持姓名，宗教语境的「弥勒」保留。 |
+| 183 | 犹太人和不适应 | 犹太人和穆斯林 | yóu tài rén hé bù shì yìng → yóu tài rén hé mù sī lín | 刘仲敬，00:45:39 | 两个离开的群体并列。第297、302段先说穆斯林，后列举不肯改宗的犹太人、摩尔人。 |
+| 184 | 格林纳达 | 格拉纳达 | gé lín nà dá → gé lā nà dá | 刘仲敬，00:45:52 | 与西班牙、摩尔人、哈里发和埃米尔相关的城市为格拉纳达；「格林纳达」也是真实国名。 |
+| 185 | 西班牙民主国家 | 西班牙民族国家 | xī bān yá mín zhǔ guó jiā → xī bān yá mín zú guó jiā | 刘仲敬，00:46:42 | 第306段明确说西班牙作为近代民族国家，此处重谈民族、宗教与经济政策。 |
+| 186 | 以下备案 | 伊莎贝拉 | yǐ xià bèi àn → yī shā bèi lā | 刘仲敬，00:47:14 | 「主要顾问」之前承接伊莎贝拉女王，与第295、311、329段所指一致；不据此复原整句。 |
+| 187 | 玩死 | 万斯 | wán sǐ → wàn sī | 刘仲敬，00:48:44 | 问谁能继承川普，紧接第356段「无论是万斯还是其他什么人」，人名在349段也重复两次。 |
+| 188 | 共和党建立的派 | 共和党建制派 | gòng hé dǎng jiàn lì de pài → gòng hé dǎng jiàn zhì pài | 刘仲敬，00:49:36 | 和「地方诸侯」并列，第234、352段都直接说「建制派」。 |
+| 189 | 布什和哈吉斯 | 布什和杜卡基斯 | bù shí hé hā jí sī → bù shí hé dù kǎ jī sī | 刘仲敬，00:49:57 | 1988年布什的竞选对手为杜卡基斯；第404期也举他为地方派系竞争提名之例。谈川普对手时，同一误形「哈吉斯」指哈里斯。 |
+| 190 | 欧洲的吉维一世 | 欧洲的极右翼势力 | ōu zhōu de jí wéi yī shì → ōu zhōu de jí yòu yì shì lì | 刘仲敬，00:50:15 | 第347段刚说「欧洲各国极右」，两处都谈选票不能转化为全国执政机会。 |
+| 191 | 案子虽然没有陈述 | 案子虽然还没有成熟 | àn zi suī rán méi yǒu chén shù → àn zi suī rán hái méi yǒu chéng shú | 刘仲敬，00:50:37 | 连续用果实成熟形容情报案件进度，第240、245段直接对比证据的成熟程度。 |
+| 192 | 我爸是你干 | 我爸是李刚 | wǒ bà shì nǐ gàn → wǒ bà shì lǐ gāng | 刘仲敬，00:51:13 | 将有家庭背景的孩子与家庭一般的孩子对照，句式对应流行语「我爸是李刚」。 |
+| 193 | 热比亚 / 这边啊 | 热比娅 | rè bǐ yà / zhè biān a → rè bǐ yà | 刘仲敬，00:54:33、00:55:32 | 第一处点出这位早年贫困、后经商的女性，第二处在同一例子中将她与另一位持家女性并举。 |
+| 194 | 自然论是 | 知人论世 | zì rán lùn shì → zhī rén lùn shì | 刘仲敬，00:55:15 | 句式为「讲究……」，随后说了解一个人要看其处境及自律，与「知人论世」相符。 |
+| 195 | 使来运转 | 时来运转 | shǐ lái yùn zhuǎn → shí lái yùn zhuǎn | 刘仲敬，00:55:37 | 讨论自律的穷人机遇好转时会迅速成功，对应成语「时来运转」。 |
+| 196 | 杨介石 / 蒋介石 | 杨洁篪 | yáng jiè shí / jiǎng jiè shí → yáng jié chí | 刘仲敬，00:57:56、00:58:50、01:00:44 | 受训者先后出现三次。第159期同一讲者也以杨洁篪说明自幼培养和外语能力。谈何应钦、毛泽东时的「蒋介石」另有所指。 |
+| 197 | 匪天 | 匪谍 | fěi tiān → fěi dié | 刘仲敬，00:57:56 | 紧前讨论间谍所需的外语及专业训练，后文多次回到间谍任务，记录讲者用语。 本条只辨讲者的用词。 |
+| 198 | 建立工作 | 间谍工作 | jiàn lì gōng zuò → jiàn dié gōng zuò | 刘仲敬，00:59:05 | 414段已直接说「间谍的任务」，后面继续谈训练、资料收集与观察环境。 |
+| 199 | 合格的见解 | 合格的间谍 | hé gé de jiàn jiě → hé gé de jiàn dié | 刘仲敬，00:59:12 | 这里说的是能收集、整合资料的人员，紧接「我不说成功……」及其职务能力。 |
+| 200 | 成功见解 | 成功的间谍 | chéng gōng jiàn jiě → chéng gōng de jiàn dié | 刘仲敬，00:59:12 | 前文「合格的」与后文「成功」比较人员胜任程度；447段明说「当了间谍」。 |
+| 201 | 房仁新 | 黄仁勋 | fáng rén xīn → huáng rén xūn | 刘仲敬，01:03:04 | 讲者转回这位女子与开场人物的关系，后接「这两个人没有办法重合起来」。 |
+| 202 | 政党能系 | 政党轮替 | zhèng dǎng néng xì → zhèng dǎng lún tì | 刘仲敬，01:04:20 | 讨论由地方选举实现执政党轮换，第459、474段明说「政党轮替」。 |
+| 203 | 永久支撑 | 永久执政 | yǒng jiǔ zhī chēng → yǒng jiǔ zhí zhèng | 刘仲敬，01:04:43 | 上下句问国民党能否长期执政及反对党能否赢得全国大选。 |
+| 204 | 晋级失动 | 静极思动 | jìn jí shī dòng → jìng jí sī dòng | 刘仲敬，01:07:09 | 蓝营长期执政，选民「准备换一换」，对应成语「静极思动」。 |
+| 205 | 省和他的选举战略 | 沈伯洋和他的选举战略 | shěng hé tā de xuǎn jǔ zhàn lüè → shěn bó yáng hé tā de xuǎn jǔ zhàn lüè | 刘仲敬，01:07:09 | 回答开场有关沈伯洋竞选的问题；「省」近姓氏「沈」。成稿按所指人物写全名。 |
+| 206 | 难舍贫困阶级 | 蓝色贫困阶级 | nán shě pín kùn jiē jí → lán sè pín kùn jiē jí | 刘仲敬，01:08:04 | 接两蒋时代以来亲蓝而贫困的选民，下一段谈这一群体的反共认同。 |
+| 207 | 选民技术 | 选民基础 | xuǎn mín jì shù → xuǎn mín jī chǔ | 刘仲敬，01:09:13 | 讨论同一政党两类选民群体的分裂，名词指政党所依靠的选民。 |
+| 208 | 杜家门第 / 度假门地 | 渡江门第 | dù jiā mén dì / dù jià mén dì → dù jiāng mén dì | 刘仲敬，01:09:13、01:10:19 | 两种误形指1949年后随国民党来台的家族，与台湾本土地方派系对举。讲者在《逆转的东亚史》中也使用「渡江门第」。 |
+| 209 | 白局长 / 白序上 | 白区党 | bái jú zhǎng / bái xù shàng → bái qū dǎng | 刘仲敬，01:09:52、01:12:27 | 第462段直称「白区党」。这些片段讲同一组织在统战拨款、派系动员中的作用。 |
+| 210 | 走激进 | 走基层 | zǒu jī jìn → zǒu jī céng | 刘仲敬，01:10:25 | 解释「一代一线」的「一线」，指直接接触选民、能拉票的地方派系。 |
+| 211 | 真理文 | 郑丽文 | zhēn lǐ wén → zhèng lì wén | 刘仲敬，01:11:47 | 国民党派系语境，主持人在第22段提问时已经明确点名郑丽文。 |
+| 212 | 反攻势力 | 反共势力 | fǎn gōng shì lì → fǎn gòng shì lì | 刘仲敬，01:11:55 | 讨论国民党传统反共力量与其他派系的分化；第480段已说「反共救国」。 |
+| 213 | 大半年 | 大罢免 | dà bàn nián → dà bà miǎn | 刘仲敬，01:12:45 | 前文第504段已点明大罢免，此处回顾上次动员花费。 |
+| 214 | 傅昆萁 | 傅崐萁 | fù kūn qí → fù kūn qí | 刘仲敬，01:13:03 | 台湾政治人物傅崐萁是地方派系的举例，立法院公开资料用「崐」。 |
+| 215 | 杀头不敢 | 撒手不干 | shā tóu bù gǎn → sā shǒu bù gàn | 刘仲敬，01:14:29 | 本句说拉拢旧敌可能使原有支持者退出，与下一句拉不到新支持者并举。 |
+| 216 | 俄国预言 | 俄国寓言 | é guó yù yán → é guó yù yán | 刘仲敬，01:14:45 | 接作家姓名及动物拉车故事，所指文类为寓言。 |
+| 217 | 克里洛夫 | 克雷洛夫 | kè lǐ luò fū → kè léi luò fū | 刘仲敬，01:14:45 | 俄国寓言作家与天鹅、梭子鱼拉车的故事互证人名。 |
+| 218 | 天有说嘴拉车 | 天鹅、梭子鱼拉车 | tiān yǒu shuō zuǐ lā chē → tiān é, suō zǐ yú lā chē | 刘仲敬，01:14:45 | 同句点名克雷洛夫，反向拉车的动物对应其寓言。 |
+| 219 | 江河之下 | 江河日下 | jiāng hé zhī xià → jiāng hé rì xià | 刘仲敬，01:15:13 | 前后都在形容财政持续恶化，句中两次使用同一成语。 |
+| 220 | 王磬山 | 王岐山 | wáng qìng shān → wáng qí shān | 刘仲敬，01:17:26 | 与习近平早期用人及反腐相连，第547段重复同一人名。 |
+| 221 | 张胜明 / 张述明 | 张升民 | zhāng shèng míng / zhāng shù míng → zhāng shēng mín | 刘仲敬，01:17:32、01:18:15 | 两处都说从事军队纪检监察的同一人，后一次与张又侠对举。 |
+| 222 | 军委员 | 军委委员 | jūn wěi yuán → jūn wěi wěi yuán | 刘仲敬，01:17:43 | 接军委成员人数和军委主席权限，机构及成员的称谓为「军委委员」。 |
+| 223 | 总政府 | 总政治部 | zǒng zhèng fǔ → zǒng zhèng zhì bù | 刘仲敬，01:18:12 | 紧接第553段两次点名掌握人事权的「总政治部」，接着讲该部门被拆分。 |
+| 224 | 权利 | 权力 | quán lì → quán lì | 刘仲敬，01:19:05 | 说军头调度、统辖军队的能力被分散，这里指职权。 |
+| 225 | 贡献物质 | 贡献的物资 | gòng xiàn wù zhì → gòng xiàn de wù zī | 刘仲敬，01:19:35 | 讨论地方向军队供给人员、零件和物资，第562段明说「各单位的物资」。 |
+| 226 | 到黑上去 | 到黑市上去 | dào hēi shàng qù → dào hēi shì shàng qù | 刘仲敬，01:21:08 | 用私酿伏特加换取计划外零件，第619段复述时明说「到黑市上去」。 |
+| 227 | 古拉河 | 古拉格 | gǔ lā hé → gǔ lā gé | 刘仲敬，01:21:56 | 苏联企业经理完不成任务受罚，「旅游」是讽刺，所指为苏联劳改营体系。 |
+| 228 | 反弹 | 反贪 | fǎn tán → fǎn tān | 刘仲敬，01:23:28 | 接「纪律一讲」并谈查禁与黑帮往来，随即以明朝整顿走私作比。 |
+| 229 | 弗朗迪 | 佛郎机 | fú lǎng dí → fó láng jī | 刘仲敬，01:24:13 | 明代福建沿海官绅走私、海贸的语境支持明代称谓「佛郎机」。 |
+| 230 | 进商 | 晋商 | jìn shāng → jìn shāng | 刘仲敬，01:24:13 | 与福建沿海贸易并举，后半句是和蒙古人贸易的山西商人。 |
+| 231 | 大明号的组织 | 大明朝的祖制 | dà míng hào de zǔ zhī → dà míng cháo de zǔ zhì | 刘仲敬，01:24:25 | 反对放松管制的人连问是否合于本朝祖制和孔子教导。 |
+| 232 | 磕到 | 科道 | kē dào → kē dào | 刘仲敬，01:24:50 | 怕负责监察的人抓住贪官，第545、549、557段反复称「科道人员」。 |
+| 233 | 整数阶段 | 整肃阶段 | zhěng shù jiē duàn → zhěng sù jiē duàn | 刘仲敬，01:27:14 | 前文反复讲清查、整顿，下一句继续谈主张整肃的一派上台。 |
+| 234 | 张幼霞 | 张又侠 | zhāng yòu xiá → zhāng yòu xiá | 刘仲敬，01:27:14 | 第555段已正确转出人名，此处继续以同一军政人物作比。 |
+| 235 | 整数牌 | 整肃派 | zhěng shù pái → zhěng sù pài | 刘仲敬，01:27:28 | 进入整肃阶段之后讲哪个派别上台、其余人避风头。 |
+| 236 | 靠自己家庭去作战 | 靠自己的家丁去作战 | kào zì jǐ jiā tíng qù zuò zhàn → kào zì jǐ de jiā dīng qù zuò zhàn | 刘仲敬，01:28:23 | 明末武人自筹兵饷、招募私属兵员，与官府征兵征粮相对。 |
+| 237 | 白市长 / 白象 / 白旭朗 / 白衣党 | 白区党 | bái shì zhǎng / bái xiàng / bái xù lǎng / bái yī dǎng → bái qū dǎng | 刘仲敬，01:29:50、01:30:35、01:31:24、01:32:20 | 几个片段连续比较同一组织和解放军的财务、动员能力，与前文明说的「白区党」相接。 |
+| 238 | 培洛系 | 佩洛西 | péi luò xì → pèi luò xī | 刘仲敬，01:30:54 | 第649段明确说这位人物访问台湾，两个片段都在谈该次访问时的军演。 |
+| 239 | 大大点史记 | 大罢免时期 | dà dà diǎn shǐ jì → dà bà miǎn shí qī | 刘仲敬，01:31:11 | 与现时竞选动员作比较，第504及509–510段明确谈大罢免时的出资。 |
 
 ## Additional Core 姨学 / Liu Zhongjing Terminology (Standard Forms)
 
