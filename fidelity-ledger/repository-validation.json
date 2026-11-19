@@ -19,7 +19,7 @@
   "experience_rows": 239,
   "discovery": ".agents/skills/transcript-proofreader",
   "runtime_sha256": {
-    "SKILL.md": "42a089c56a800aeda57c20677d6adc4501026cf31b7ce166ad617790fc3d18b7",
+    "SKILL.md": "96b45782fd0b70ac21d7db3449d2d7a554aee40d100e61f5832d0d723b15f3e0",
     "references/reference-einsohn-copyediting.md": "64aa670c2fc6e3f155dca2c4cacf5ccc519cdac19bac4997afd7702ed1aac41b",
     "references/reference-hill-king-oral-history.md": "f1b7ea8c94c86c71dbf3b250ad0b378ad4c657b2bdfb6749122d26026fc9ca8b",
     "references/reference-saller-editorial-relations.md": "68bc4156ff122061d5ca545c852f605149492d145b8acbcc412a53c0ffd68c21",
@@ -49,7 +49,7 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
-      "master_body_tokens": 4093,
+      "master_body_tokens": 4212,
       "master_budget": 3875,
       "master_capabilities": 7,
       "master_guideline": 4500,

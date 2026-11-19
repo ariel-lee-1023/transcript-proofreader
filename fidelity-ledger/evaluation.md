@@ -40,3 +40,9 @@ This is a bounded authoring review of decision boundaries, not a new independent
 | User requests a clean Word/PDF and all editorial explanations in chat | Use the supported repair in the document; put exact original → repair and inference status only in chat. Do not insert editorial brackets or notes against that preference. |
 
 Validation checks skill metadata, source routing, unchanged numbered rows, links, discovery and runtime hashes. They do not measure whether a model will reliably make these decisions on unseen transcripts. The frozen independent acceptance suite and its UNRUN status remain unchanged.
+
+## Editorial judgment spot check — 2026-11-19
+
+Two separate readers proofread the same eight-segment simulated oral history, one with the previous instructions and one with the revised decision rules. Each received the transcript, a cast and venue list, and the same speaker's earlier account. Neither received an answer key or audio. The transcript assigned similar-sounding names to a photographer and a composer, named a real tour stop while describing an incident previously located at another stop, and left a volunteer association's name incomplete. Both associations had taken part. One had lent money. Two reported statements also appeared to conflict with what ultimately happened.
+
+Both readers used the job credits to resolve the names, preserved the reported statements and left the volunteer association open. Both requested the same two intervals. In the location passage the earlier reader inserted the alternative place name while requesting replay. The revised reader kept the transcribed, independently attested place name and cited the distinctive incident as the reason to check the recording. This comparison illustrates one editorial decision. It does not establish a change in error rate.

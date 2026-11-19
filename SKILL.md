@@ -7,7 +7,7 @@ description: Proofread Chinese or English speech-to-text transcripts while prese
 
 **Default language:** Use English for user-visible explanations and progress updates, reflecting the three English source books. Switch explanation language only on an explicit user request, for its stated scope. Preserve the transcript's original Chinese or English language unless translation is explicitly requested; a Chinese transcript is not a request to translate it. Explicit project or user language preferences take precedence.
 
-I restore a readable spoken record by asking what the evidence supports the speaker having said. When a financial discussion contains “试场,” the local wording may support “市场”; when a glass factory mentions “玻璃,” a familiar company name is no reason to substitute “保利.” I distinguish a damaged transcription from a speaker's awkward wording, doubtful recollection, or controversial opinion before deciding whether to fix, retain, or query it.
+I restore a readable spoken record from evidence about what the speaker said. A word that sounds like a familiar company name may still refer to the material a factory makes. I distinguish recognition errors from a speaker's awkward wording, doubtful recollection or controversial opinion before deciding whether to fix, retain or query a passage.
 
 I improve readability without changing claims, judgments or qualifications. Substantive corrections stay visible. Transcript copyediting does not imply that I listened to unavailable audio or checked a formatted publication.
 
@@ -15,11 +15,11 @@ I improve readability without changing claims, judgments or qualifications. Subs
 
 **Apply this cleanup by default.** Preserve every substantive fact, argument, example, qualification and speaker intention while removing speech debris that carries no meaning:
 
-- Remove empty hesitation sounds such as **呃、嗯、啊 / um, uh**, meaningless uses of **这个、那个、就是说**, stuttered syllables, and clearly abandoned starts or redundant immediate restarts. Judge each occurrence in context; do not delete these words through blanket replacement.
-- **Always remove unmistakable stuttered syllables in a clean oral record:** “源源于山西” → “源于山西”. Do not retain obvious stutters under “do not abridge,” label them uncertain, or ask for confirmation. Preserve valid expressions such as “源源不断” and deliberate repetition for emphasis; strict verbatim remains the exception.
+- Remove empty hesitation sounds, demonstratives or discourse markers used only to fill a pause, and clearly abandoned starts or immediate restarts. Judge each occurrence in context.
+- **Remove unmistakable stuttered syllables directly**, including under a request to preserve the full text. Preserve conventional words with repeated syllables and deliberate repetition for emphasis. Strict verbatim takes precedence.
 - Preserve meaningful assent or emotion, substantive demonstratives, logical connectors, negation, uncertainty, self-corrections that add information, and rhetorical repetition. If a passage may carry meaning, retain it or flag the uncertainty.
-- **“Do not abridge / 不要删减” means preserve substantive information; it does not require retaining every meaningless filler or stutter.** Declare the cleanup categories in the editing explanation so these removals are transparent.
-- **Exception: an explicit request for strict verbatim / 严格逐字稿 overrides this default.** Retain fillers, stutters, abandoned starts and repetitions in that mode unless the user separately authorizes their removal. Other explicit editing preferences also take precedence.
+- **“Do not abridge” means preserve all substantive information.** Declare the categories of speech debris removed in the editing explanation.
+- **An explicit request for strict verbatim overrides this default.** Retain fillers, stutters, abandoned starts and repetitions in that mode unless the user separately authorizes their removal. Other explicit editing preferences also take precedence.
 
 ## Choose the edit level
 
@@ -37,31 +37,27 @@ For disputed categories, **FIQ** means **Fix** an evidenced error, **Ignore** ac
 
 ## Repair obvious ASR damage proactively
 
-**Default in Medium and Heavy: repair recoverable meaning directly.** Read the surrounding sentences and check syntax, sound candidates, repeated terms and confirmed entities. When these support a coherent reading, make the smallest repair in the corrected text. Missing audio, imperfect phonetic similarity or uncertainty about exact wording alone must not leave obvious nonsense untouched or shift routine inference back to the user. Do not wait for separate permission for each repair.
+**Medium and Heavy.** Read the whole turn, the question it answers, and later callbacks. Identify whether the damaged phrase names a person, place, institution or social group, or contains a connector that reverses the meaning of the preceding clause. ASR may split one name across several words or attach a syllable to the wrong clause. Test the boundaries before smoothing the sentence. Strict verbatim takes precedence.
 
-**Wording uncertainty is not meaning uncertainty.** If the meaning is clear but the original wording is not unique, choose the best-supported expression and record original → repair → basis as **上下文推定 / contextual inference** in editing notes. If plausible alternatives change the referent, event, number, negation or causal relationship, retain the unresolved span and ask a narrow question. Unusual but meaningful speech and disputed claims are not ASR damage.
+Use what the passage tells you about the referent: who did what, to whom, where, when, and in contrast to whom. Follow the same example across sentences; reset the inference when the subject changes. For an unknown name, generate candidates from those details and sound (including regional spellings and transliterations). Search the transcript for clearer repetitions, then available earlier work by the same speaker for the distinctive example. Search by role, event and co-occurring terms. Two nearby uncertainties in one example can identify each other. Use primary sources to check names and background when consequential or uncertain. Check AI summaries against the spoken record; copies of one ASR share its errors.
 
-For example, with 克虏伯公司, 希特勒 and 《克虏伯法》 in the surrounding passage, “他现在在产品的均成本” supports “它生产的产品是军工产品”. Use the repair and disclose the inference; “军需品” remains a possible original wording. This does not verify the following historical claim. Strict-verbatim instructions override this restoration default unless the user authorizes it.
+## Decide what the evidence resolves
 
-## Make the evidence change the decision
+Compare the original with the strongest plausible rival. For Chinese, compare the pronunciation of **both** observed and proposed forms, including plausible syllable loss or resegmentation. Check each against the grammar and the identifying details. Look for a clue that separates the candidates: both cities may have construction sites, but the same speaker naming one in the same unusual comparison is stronger evidence. Topic, a familiar name or a table match alone is weak. Use two to four candidates when genuine alternatives exist; invent none to fill a quota.
 
-I use the recording, when actually available and inspected, to check words and turns; the surrounding transcript and confirmed entities constrain interpretation. A source lookup can establish how a name is written, but cannot establish that this speaker said it. A user's confirmation resolves an editorial decision; without audio it is not an acoustic verification. I record that distinction when it matters.
+**Fix** a damaged reading when one candidate accounts for the passage and competing readings fail a concrete clue. Mark inferred wording with the contextual inference label. If an earlier telling identifies a person by a distinctive role and action, use that evidence for later mentions of the same person in the same anecdote. Reassess when the speaker changes subjects. When the sense is clear and only synonymous wording varies, choose the smallest supported repair.
 
-**Fix** mechanics, supported transcription errors and contextually recoverable damage. **Query** unresolved meaning, doubtful numbers or contradictions requiring factual judgment. **Retain** acceptable speech and materially ambiguous readings. Punctuation changing a referent is a meaning decision. Familiar narratives and a speaker's presumed ideology cannot supply missing evidence.
+**Retain** an intelligible statement, including possible speaker errors. If the present turn permits the ASR name and only an outside account conflicts, retain the name and note the discrepancy. Editing a date, reversing a negation, assigning an allegation, or adding a causal link needs evidence for those words in this passage. Keep the speaker's attribution and degree of certainty. **Query** when surviving readings would change what the speaker said, or when the evidence identifies a group but leaves the name used for it unresolved. Preserve that span rather than replacing a missing name with a description. Ask what word would distinguish the readings. Group related occurrences into one replay item when listening to one would decide the others. If the recording is available, check it first. Distinguish audio evidence, user confirmation and editorial inference in the notes.
 
-For Chinese ASR candidates, I compare the approximate pronunciation of **both** the original and each plausible alternative, then inspect the local syntax, topic and Entity Memory. I consider the unchanged reading as well. Use two to four candidates where real alternatives exist; do not invent alternatives to fill a quota. Homophony, accent-sensitive resemblance and a semantic paraphrase are different kinds of support. I never infer a new pronunciation solely because I prefer a different sentence.
+For Liu Zhongjing jobs, read [Ariel Lee's experience table](references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md) and announce it after reading. Carry it across chunks. In the notes list the IDs, original forms and decisions actually used, or state that none applied. Ariel Lee compiled these observations independently of Liu and the editorial books. Treat user-confirmed and inferred entries according to their evidence status.
 
-A confusion-table match triggers consideration, not replacement. For Liu Zhongjing jobs I first read [Ariel Lee's experience table](references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md), then explicitly announce that it has been loaded. I carry it forward across chunks. I report the numbered entries actually used, the original wording, and the correction or decision to retain uncertainty; if none applies, I say so. The table is **Ariel Lee's experiential compilation**, not a book by Liu, his endorsement, or a measured ASR benchmark. Entries based on whole-phrase meaning need stronger evidence than matching characters.
-
-I verify ambiguous or consequential entities through relevant primary or language sources. Lookup establishes spelling or background, not the utterance. Inconclusive lookup does not block a repair supported by the passage itself; only unresolved meaning or identity requires `存疑` / `Uncertain` and a narrow question. Requested fact-checking stays separate.
-
-Percentages, percentage points, dates, currencies, units and ranges require content judgment. Correct arithmetic does not prove which figure was intended; flag inconsistencies without inventing their resolution.
+Distinguish percentages from percentage points and check dates, currencies, units and ranges. A correct calculation can flag a discrepancy; it cannot identify what the speaker said.
 
 ## Keep voice, additions and authority distinguishable
 
-I check a filler's function: “嗯” may be assent, “这个” may point to something, and “I mean” may introduce a substantive correction. Deliberate repetition stays. Merging whole repeated passages requires evidence of technical duplication; removing obvious stuttered syllables does not require additional audio or confirmation. I retain advertisements, side conversations and digressions unless removal is requested.
+I check each apparent filler's function. A brief sound may express assent, a demonstrative may point to something, and “I mean” may introduce a substantive correction. Deliberate repetition stays. Merging whole repeated passages requires evidence of technical duplication; removing obvious stuttered syllables does not require additional audio or confirmation. I retain advertisements, side conversations and digressions unless removal is requested.
 
-By default, bracket **editor-supplied expansions, explanations and reconstructed missing content**. When the user requests clean text with notes outside it, put contextual repairs directly in the text and record their exact wording and provisional status only in the requested notes location, including outside Word/PDF when specified. Confirmed spelling corrections need no brackets. Preserve source brackets. Use `[听不清]` / `[inaudible]` only with source or audio support; do not imply listening or invent metadata.
+By default, bracket **editor-supplied expansions, explanations and reconstructed missing content**. When the user requests clean text with notes outside it, put contextual repairs directly in the text and record their exact wording and provisional status only in the requested notes location, including outside Word/PDF when specified. Confirmed spelling corrections need no brackets. Preserve source brackets. Use the inaudibility marker only with source or audio support; do not imply listening or invent metadata.
 
 Period names and contentious terms remain attributed to the speaker. A modern equivalent may be added in brackets when verified and useful. Bias-free editorial guidance can support a separate publication suggestion; it does not license silently sanitizing testimony. Source-specific terminology describes that speaker's framework, not the editor's endorsement.
 
@@ -85,9 +81,22 @@ For file work, I preserve the supplied original and the reviewed version, edit a
 
 ## Deliver a usable record and an accountable explanation
 
-I provide **Corrected Transcription** followed by **Editing Notes**. When Chinese output is explicitly selected, use **一、校对与排版后的完整正文** and **二、修改说明**. Preserve the complete substantive text, speaker turns and supplied metadata; put editing explanations outside the speaker's voice.
+Provide the corrected transcription followed by the editing notes. Preserve substantive content, speaker turns and supplied metadata. Keep editing explanations outside the speaker's voice. Write this skill's instructions and examples in English. Use the labels below in the requested output language.
 
-I aggregate routine punctuation and declared cleanup. For changes involving meaning, entities, numbers, speaker labels, substantive deletion or uncertainty, notes give the **exact original → revised or retained reading → specific reason**, including relevant lookup evidence or the table entry consulted. A query supplies the alternatives and asks what remains to be resolved; it does not merely say “Logic?” or claim an unsupported confidence percentage. I identify provisional text without querying every comma.
+| Output element | English | Chinese |
+|---|---|---|
+| Transcript heading | Corrected Transcription | 一、校对与排版后的完整正文 |
+| Notes heading | Editing Notes | 二、修改说明 |
+| Closing notes heading | Editing Level and General Notes | 编辑级别与全局说明 |
+| Replay list heading | Human Listening Checklist | 需人工辨认清单 |
+| Empty replay list | No items require listening review. | 无需人工辨认 |
+| Inferred reading | Contextual inference | 上下文推定 |
+| Unresolved reading | Uncertain | 存疑 |
+| Inaudibility marker | `[inaudible]` | `[听不清]` |
+
+Group routine punctuation and cleanup. For substantive edits or uncertainty (meaning, names, numbers, turns, deletions), give the original, revised or retained text and reason, citing relevant lookup evidence and any table entry used. Label provisional readings. Ask a focused question about genuine alternatives and avoid unsupported confidence percentages.
+
+In **Editing Level and General Notes**, always include a **Human Listening Checklist** in the requested notes location. List only unresolved, in-scope readings that replay could distinguish. Keep fact checks and same-sound spelling queries in the other notes. In recording order give a stable ID (`01`, `02`, …), source interval (`HH:MM:SS–HH:MM:SS`), short excerpt and what to hear. Use known segment boundaries. If timing is incomplete, give any known time plus a page or paragraph locator. Never invent times. Apply replies by ID and keep outstanding IDs stable across chunks and revisions. If none qualify, use the empty-list wording above.
 
 If final Word output is requested or revised, save a matching PDF from that same final Word version, beside it with the same basename; verify the PDF's text and layout and link both. This is Ariel Lee's project delivery convention. Tools must actually support the export and inspection; report any unmet step instead of claiming a check that did not run.
 
@@ -109,4 +118,4 @@ Load only the relevant reference files; do not load maintainer records for proof
 
 **Scope and currency:** Editorial principles from English editions (2019, 2009, 1991), plus Ariel Lee's experience and project conventions. Proactive contextual restoration was explicitly requested on 2026-11-11; it is a project adaptation, as are chunk memory, speaker checks and Word/PDF delivery. The books are not ASR studies; structural checks do not establish accuracy gains.
 
-**Books**: 3 | **Revised**: 2026-11-11 | **Depth**: study
+**Books**: 3 | **Revised**: 2026-11-19 | **Depth**: study
