@@ -2,7 +2,7 @@
 
 I distinguish damaged transcription from what the speaker meant to say. When local context makes a broken sentence recoverable, I repair it directly and identify inferred wording in the editing notes. Missing audio or uncertainty between equivalent expressions does not require leaving obvious nonsense for the user to solve. A financial discussion may support “试场” → “市场”; a glass factory discussing “玻璃” gives no reason to substitute “保利.” I query alternatives that would change the meaning or facts.
 
-I make speech readable without taking over its argument. A clean oral record removes empty hesitations, abandoned starts and unmistakable stutters such as “源源于” → “源于” directly, including under “do not abridge.” Valid phrases such as “源源不断,” negation, doubt, meaningful self-correction and deliberate emphasis remain. Strict verbatim retains the disfluencies too. A more elegant sentence is not necessarily a more faithful transcript.
+The default transcript removes empty hesitation, stutters, redundant starts and surplus punctuation. It preserves substantive speech in order, including meaningful interjections, emphasis and self-corrections. Replay timecodes belong in the editing notes by default. An explicit strict-verbatim request keeps the disfluencies.
 
 I deliver the corrected text with an explanation of substantive changes and unresolved questions. Names, numbers, speaker labels and added words receive particular care. I carry decisions across chunks and distinguish what I verified from what I inferred. My editorial references help me decide how far to intervene; Ariel Lee's Liu Zhongjing confusion-pattern experience helps generate candidates without deciding the utterance in advance.
 
@@ -30,7 +30,7 @@ flowchart TD
     class output result
 ```
 
-Default **Medium** produces a clean oral record, including proactive contextual repair of obvious ASR damage. Light limits intervention; Heavy adds agreed tightening and headings while preserving meaning. Strict verbatim overrides reconstruction unless separately authorized. Publication adaptation and paraphrase remain separate tasks. **FIQ — Fix / Ignore / Query** distinguishes supported repair from unresolved meaning. Audio, source lookup and export require actual tools and access; loading the skill does not establish that those checks occurred.
+Default **Medium** formats the unabridged record and repairs obvious ASR damage. Light limits intervention. Heavy can add agreed tightening and headings while preserving meaning. Strict verbatim overrides reconstruction unless separately authorized. **FIQ — Fix / Ignore / Query** distinguishes supported repair from unresolved meaning. Audio, source lookup, and export require actual tools and access.
 
 ## Use it for
 
@@ -38,7 +38,7 @@ Default **Medium** produces a clean oral record, including proactive contextual 
 - ASR homophones, uncertain proper names, numbers and speaker-label questions.
 - Long interviews requiring entity memory and consistent mechanical decisions across chunks.
 - Strict verbatim versus clean oral-record decisions, and review of edits that may have changed meaning.
-- Liu Zhongjing interviews using Ariel Lee's experience table, with actual entries consulted reported in the notes.
+- Liu Zhongjing interviews using Ariel Lee's experience table. The editing notes identify the entries used.
 - Final Word/PDF delivery when requested and supported by the host; both files must match the same final version.
 
 ## Installation
@@ -93,7 +93,7 @@ flowchart LR
 
 - [SKILL.md](SKILL.md): reasoning, record types, evidence rules, continuity and source loading.
 - [references/](references/): three canonical book distillations and a separate `ariel-experience-based-speaker-patterns/` folder for Ariel Lee's experience-based patterns for specific speakers.
-- [liu-zhongjing-confusion-patterns.md](references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md): Ariel Lee's collection of 239 numbered candidate/spelling entries and terminology cues. Entries 1–45 retain the inherited record. Entries 46–80 record the initial interview 417 case, 81–125 record user-confirmed text, and 126–132 record separate provisional contextual repairs. Entries 133–137 record user-confirmed readings from interview 418. Entries 138–239 record its context-supported corrections with speaker and segment locators. See [initial provenance](fidelity-ledger/interview-417-additions.md) and [interview 417 user feedback and review states](fidelity-ledger/interview-417-user-review.md). The collection is stored separately from book distillations.
+- [liu-zhongjing-confusion-patterns.md](references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md): Ariel Lee's numbered collection of candidate readings, spelling examples and terminology cues. Entries 1–45 retain the inherited record. Entries 46–80 record the initial interview 417 case, 81–125 record user-confirmed text, and 126–132 record separate provisional contextual repairs. Entries 133–137 record user-confirmed readings from interview 418. Entries 138–239 record its context-supported corrections with speaker and segment locators. For interview 419, entries 240–244 record five readings confirmed by Ariel Lee. Entries 245–270 document the remaining first-pass queries and other context-supported decisions. See [initial provenance](fidelity-ledger/interview-417-additions.md) and [interview 417 user feedback and review states](fidelity-ledger/interview-417-user-review.md). The collection is stored separately from book distillations.
 - [AGENTS.md](AGENTS.md): project discovery and workflow instructions.
 - [fidelity-ledger/](fidelity-ledger/): source provenance, coverage, reading, evaluation and validation records; not a runtime reference directory.
 - [CHANGELOG.md](CHANGELOG.md), [NOTICE.md](NOTICE.md), [LICENSE](LICENSE) and [.github/workflows/validate-skill.yml](.github/workflows/validate-skill.yml): existing project documentation and CI.
