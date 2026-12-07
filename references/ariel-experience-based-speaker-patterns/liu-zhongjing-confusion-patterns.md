@@ -16,11 +16,21 @@ description: Ariel Lee's experience-based candidate readings and terminology for
 This table supplies candidate readings reported in Ariel Lee's work with Liu Zhongjing transcripts. It includes identity spellings, plausible sound confusions, and longer contextual reconstructions. These are different kinds of evidence. Political descriptions below summarize terminology associated with the speaker's discourse, not the proofreader's factual judgment or endorsement.
 
 **Critical Rules (from transcript-proofreader core principles):**
-- Use **only** when a trigger condition is met (e.g., phonetic similarity + abrupt semantic break, first occurrence of name-like string, known confusion pattern match, or context of warlord-era / class/order / 诸夏 theory / military-industrial / geopolitical strategy discussion).
-- **Never override** the actual transcript content or speaker intent. If the transcript consistently uses a non-standard variant, respect it and document the choice in Entity Memory.
-- Always cross-check against running Entity Memory, immediate surrounding sentences, and (when first occurrence or uncertain) perform tool-based verification (web_search / browse_page).
+- Consult a row when its pronunciation, spelling or example bears on the passage.
+- Respect a variant supported by the speaker’s own writing or independently attested usage and record it in Entity Memory. Repetitions from the same ASR or its AI summary can repeat one error.
+- Check each proposed reading against the surrounding speech and prior identifications. For historical arguments, follow the procedure below even when a familiar name appears to fit.
 - Apply the core's proactive restoration rule: repair obvious ASR damage when local evidence supports recoverable meaning, and disclose uncertain wording as `上下文推定`. Retain the original and mark `存疑` when materially different meanings remain unresolved; missing audio alone is not a veto.
 - This table does **not** replace the Phonetic Reasoning Protocol or Default Verification Rule in the skill.
+
+## Verifying terms in Liu Zhongjing’s historical arguments
+
+For each historical analogy or other historical argument, identify the people, places, polities, institutions, factions, events and period-specific terms on which it depends. Look up how Liu used those terms in earlier interviews, lectures or writings. This applies to familiar names and to terms missing from this table. A row supplies a possible reading. Even a user-confirmed row establishes only what was said on the recorded occasion.
+
+1. Search for the example as Liu tells it. If a name is garbled, search by office, action, counterpart and the point of comparison. Try other Chinese transliterations or the original-language name. Read the surrounding passage to see who did what. One passage can establish several related terms.
+2. Test each reading against the audio or transcribed sounds, the sentence and the historical setting. Use historical scholarship or primary sources to check the dates, geography, offices and relationships **on each side** of an analogy. An analogy can intentionally connect different centuries. A historically possible identification still needs evidence that Liu meant it here. Preserve his intelligible historical claims and note a factual discrepancy separately.
+3. When the evidence distinguishes a reading, use it in the transcript. In the notes, give the earlier work and a passage locator, the historical source used, and the clue that distinguished the candidate. Label an inferred reading `上下文推定`. If no parallel passage turns up, say so and weigh the remaining evidence. Keep `存疑` for alternatives that still change the meaning.
+
+In interview 420, the listener heard three characters before 「内阁」 in a passage about the French government and the Catholic Church competing for control of primary schooling. Searching for that dispute led to interview 147 (31:25), which names 「茹费理（Jules Ferry）内阁」, and interview 232 (09:30), which describes the same cabinet contesting control of education. Ferry’s role in secular primary education fits the event. Together these clues support 「茹费理内阁时期」. [Interview 147](https://www.youtube.com/watch?v=31a-Ddbp8wU&t=1885s) · [Interview 232](https://www.youtube.com/watch?v=GdeoLTGi7_0&t=570s) · [French Senate archives](https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/la-loi-sur-lenseignement-primaire-obligatoire-1882.html)
 
 ## Evidence gates before using a row
 
@@ -331,9 +341,9 @@ These are the experience compilation's terminology cues and glosses, not indepen
 
 ## Quick Reference: When to Trigger Verification vs Table
 
-- First occurrence of a proper name, institution or technical term → verify when its written form is genuinely ambiguous or consequential. Mere novelty does not require a search.
-- Clear phonetic/orthographic match to a row above + semantic awkwardness or topic match → consider table correction, but still verify if first time or low confidence.
-- Consistent speaker usage of variant → respect and note in Entity Memory Update; do not "correct" to table form.
+- Historical analogy or argument → search Liu’s earlier use of its terms and check their historical fit, whether or not this table contains them.
+- Outside a historical argument, verify a new name, institution or technical term when the written form or identity is ambiguous or consequential. Use a plausible table match to generate a candidate and test it in the current passage.
+- Independently attested speaker variant → retain it and record where Liu used it. Treat repeated spellings from a single ASR as one source.
 
 For new entries, record Ariel Lee's or another identified contributor's observation, the supplied original, candidate, context, correction basis and review state. Keep one-off candidates explicitly provisional; claim recurrence only with identifiable repeated observations. Do not invent timestamps or retrospective evidence for existing entries. Maintenance provenance belongs in `fidelity-ledger/`, while this file remains the runtime candidate reference.
 
