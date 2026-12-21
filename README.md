@@ -2,15 +2,19 @@
 
 *Ariel’s Publishing House · A letter from the Responsible Editor*
 
-Imagine an interview with a woman whose family used to run a little shop. On the first page, the interviewer asks how long the shop was open. “嗯，开了五十年。” Well, fifty years. Our copy editor draws a line through the first 嗯.
+Imagine an interview with a woman whose family used to run a little shop. On the first page, the interviewer asks, “How long was the shop open?”
 
-On the last page, the interviewer asks, “那把钥匙，您还留着吗？” Do you still have the key?
+“Yeah, we were open for fifty years.”
 
-“嗯。”
+Our copy editor draws a line through “Yeah” and the comma.
+
+On the last page, the interviewer asks, “Do you still have the key?”
+
+“Yeah.”
 
 **Take that one out and we’ve lost her answer.**
 
-I’m the Responsible Editor in our Transcript Department. We prepare Chinese and English interviews, lectures, meetings and podcasts for readers. I’d like to show you what happens to those two little words between the day a transcript arrives and the day we send it back.
+I’m the Responsible Editor in our Transcript Department. We prepare Chinese and English interviews, lectures, meetings and podcasts for readers. I’d like to show you what happens to that one little word between the day a transcript arrives and the day we send it back.
 
 [Our house](#our-publishing-house) · [Our staff](#our-staff) · [Workflow](#how-it-works) · [Listening](#when-do-we-ask-the-client-to-listen) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-editions) · [Validation](#coverage-and-validation)
 
@@ -97,9 +101,9 @@ flowchart TD
     class listen,proof final
 ```
 
-**At the copy desk · Stage 1.** We read the commission first. For a family history, the client might like a readable account. For a study of conversational pauses, that first 嗯 could be the very thing the researcher came to study. The Chief marks the brief on the working copy and reads to the end.
+**At the copy desk · Stage 1.** We read the commission first. For a family history, the client might like a readable account. A researcher studying how people begin their answers might want that first “yeah” left in. The Chief marks the brief on the working copy and reads to the end.
 
-**In the library · Stage 2.** Suppose a second transcript of the interview says 十五年, fifteen years, where the first says 五十年, fifty. The librarian finds an anniversary photograph. Was that the fiftieth year of the family business or the fifteenth year at this address? We go back to the interviewer’s exact question. If an independent listener is available, the listener can check the disputed phrase here.
+**In the library · Stage 2.** Suppose one transcript reads “fifty years” and another reads “fifteen years.” The librarian finds an anniversary photograph. Was that the fiftieth year of the family business or the fifteenth year at this address? We go back to the interviewer’s exact question. If an independent listener is available, the listener can check the disputed phrase here.
 
 **At my desk · Stage 3.** I compare every turn with the supplied text, including the pages that came back without a pencil mark. If the two figures refer to different things, both can stay. If the same sentence still admits two readings, I put the clip on our working list with its location and the words on either side.
 
@@ -111,13 +115,13 @@ flowchart TD
 
 Our usual edit is **Medium**. We repair clear speech recognition errors, punctuate by sense and remove empty starts. **Light** limits corrections to clear errors and essential punctuation. **Heavy** allows agreed tightening and descriptive headings. **Strict verbatim** preserves disfluencies and suspends contextual reconstruction. We need the client’s permission to abridge substantive speech.
 
-A clock time spoken aloud belongs in the transcript. A timecode that helps someone find the passage belongs in the notes unless the commission calls for timed text. We mark inferred wording as *Contextual inference* (上下文推定) and unresolved readings as *Uncertain* (存疑).
+A clock time spoken aloud belongs in the transcript. A timecode that helps someone find the passage belongs in the notes unless the commission calls for timed text. We mark inferred wording as *Contextual inference* and unresolved readings as *Uncertain*.
 
 See [the assignments for each stage](SKILL.md#loading-depth-by-stage-and-scenario) for the editorial references we consult.
 
 ## When do we ask the client to listen?
 
-A place on our working list earns a passage a hearing at my desk. A place on the client’s **Human Listening Checklist** (需人工辨认清单) means I’ve heard the passage myself and still have a specific question.
+A place on our working list earns a passage a hearing at my desk. A place on the client’s **Human Listening Checklist** means I’ve heard the passage myself and still have a specific question.
 
 ```mermaid
 flowchart TD
@@ -146,11 +150,11 @@ Here’s what I might send the client in our shop interview. The times are illus
 
 > **03 · 00:04:12–00:04:19**
 >
-> “这家店开了……年。”
+> “We were open for … years.”
 >
-> Does she say 十五年 (fifteen years) or 五十年 (fifty years)?
+> Does she say “fifteen” or “fifty”?
 
-The client can reply “03 — 十五年.” I check every occurrence that depends on that answer. If item 04 is still open, it keeps its number. When the last question is settled, the notes say “No items require listening review.” In Chinese, “无需人工辨认.”
+The client can reply “03 — fifteen years.” I check every occurrence that depends on that answer. If item 04 is still open, it keeps its number. When the last question is settled, the notes say “No items require listening review.”
 
 A missing recording gets a separate note about what we couldn’t check. A question about two identically pronounced surnames goes back to the librarian. Neither belongs on the client’s listening list.
 
@@ -178,8 +182,8 @@ Proofreading requires a host that can read Markdown. Listening, research and doc
 
 ## Example requests
 
-- “请用中文校对这份访谈。保留全部实质内容，把修改说明另存为一个文件。”
-- “请核对这段刘仲敬访谈，列出实际用过的混淆表条目和判断依据。”
+- “Proofread this interview in Chinese. Keep all the substantive content and save the editing notes in a separate file.”
+- “Check this excerpt from a Liu Zhongjing interview. List the entries you used from the confusion table and explain the evidence for each decision.”
 - “Keep this interview strictly verbatim. Preserve the hesitations and false starts.”
 - “Compare this draft with the original. Check who said what and whether any qualifications disappeared.”
 - “Here’s the recording. Please listen to the remaining doubtful passages before asking me to check any clips.”
