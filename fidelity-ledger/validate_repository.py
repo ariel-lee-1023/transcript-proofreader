@@ -3,7 +3,7 @@
 
 Usage: python3 fidelity-ledger/validate_repository.py [--book-tools /path/to/Books-to-Skill-Refs]
 The upstream path enables the full book/reference/budget and injection scans.
-This checker does not run model acceptance or verify source audio.
+Acceptance checks cover fixture structure only. They never run a model or play audio.
 """
 import argparse
 import hashlib
@@ -14,8 +14,80 @@ import subprocess
 import sys
 
 
+FROZEN_SUITE_SHA256 = 'e95aea114c1fd90a8348948ccca63b5a280d1139193cab30a0ca9120a977e086'
+
+
+def unique_keys(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise ValueError(f'duplicate JSON key {key!r}')
+        obj[key] = value
+    return obj
+
+
+def check_acceptance(ledger):
+    """Protect the original bytes and check the two text partitions and grader key."""
+    frozen = (ledger / 'acceptance-suite.json').read_bytes()
+    if hashlib.sha256(frozen).hexdigest() != FROZEN_SUITE_SHA256:
+        raise ValueError('frozen acceptance-suite.json changed')
+    original = json.loads(frozen)['tasks']
+    suite = json.loads((ledger / 'acceptance-suite-workflow.json').read_text(encoding='utf-8'),
+                       object_pairs_hook=unique_keys)
+    rubric = json.loads((ledger / 'workflow-rubric.json').read_text(encoding='utf-8'),
+                        object_pairs_hook=unique_keys)
+
+    def text(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    if (not isinstance(suite, dict) or suite.get('version') != 2
+            or suite.get('defined_before_extraction') is not True
+            or not all(text(suite.get(k)) for k in ('scope', 'baseline_prompt'))
+            or not isinstance(suite.get('tasks'), list) or not isinstance(rubric, dict)):
+        raise ValueError('invalid workflow v2 header, tasks or rubric')
+    ids = set()
+    frozen_ids = {t['id'] for t in original}
+    groups = {t['group']: 'frozen' for t in original}
+    phases = {'development': [], 'final': []}
+    kinds = {'apply', 'inapplicable', 'disagreement', 'unsupported'}
+    fields = ('id', 'kind', 'group', 'partition', 'prompt')
+    for task in suite['tasks']:
+        if not isinstance(task, dict) or not all(text(task.get(k)) for k in fields):
+            raise ValueError('workflow task needs nonempty id, kind, group, partition and prompt')
+        key, phase, group = task['id'], task['partition'], task['group']
+        if key in ids or key in frozen_ids:
+            raise ValueError(f'duplicate or frozen task ID {key}')
+        ids.add(key)
+        if phase not in phases or task['kind'] not in kinds:
+            raise ValueError(f'{key}: unknown partition or kind')
+        if groups.setdefault(group, phase) != phase:
+            raise ValueError(f'{key}: scenario group crosses partitions or reuses a frozen group')
+        if type(task.get('references_required')) is not bool:
+            raise ValueError(f'{key}: references_required must be boolean')
+        for label, mapping in [('criteria', task.get('criteria')), ('rubric', rubric.get(key))]:
+            if (not isinstance(mapping, dict) or set(mapping) != {'c1', 'c2'}
+                    or not all(text(v) for v in mapping.values())):
+                raise ValueError(f'{key}: {label} needs nonempty c1 and c2')
+        if task.get('qualification_criteria') != ['c2']:
+            raise ValueError(f'{key}: c2 must be the qualification criterion')
+        phases[phase].append(task)
+    if ids != set(rubric):
+        raise ValueError('workflow rubric IDs must match workflow task IDs')
+    for phase, tasks in phases.items():
+        if {t['kind'] for t in tasks} != kinds or not any(t['references_required'] for t in tasks):
+            raise ValueError(f'{phase}: need all four kinds and a reference-dependent task')
+        prefix = 'wf-dev-' if phase == 'development' else 'wf-final-'
+        required = {f'{prefix}{n:02d}' for n in range(1, 8)}
+        if not required <= {t['id'] for t in tasks}:
+            raise ValueError(f'{phase}: missing a documented workflow case')
+
+
 def check(root, book_tools=None):
     errors = []
+    try:
+        check_acceptance(root / 'fidelity-ledger')
+    except (OSError, ValueError) as exc:
+        errors.append(f'Acceptance fixtures: {exc}')
     for rel in ('SKILL.md', 'AGENTS.md', 'README.md', 'LICENSE', '.gitignore',
                 'references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md', 'fidelity-ledger/source-manifest.json'):
         if not (root / rel).is_file():

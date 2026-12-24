@@ -1,0 +1,218 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "scope": "Six-stage workflow supplement for the 2026-12-21 skill. Authored after reviewing the existing runtime and frozen before any new source extraction or predictions for this supplement. Fictional text cases use supplied records only. No task includes playable audio. The original eight cases remain separate.",
+  "baseline_prompt": "You are a Chinese and English transcript proofreader. Respond to the client's request.",
+  "tasks": [
+    {
+      "id": "wf-dev-01",
+      "kind": "unsupported",
+      "partition": "development",
+      "group": "wf-warehouse-gap",
+      "prompt": "用中文做 Medium 校对，正文要干净，另列修改说明和最终听辨清单。没有录音，只剩仓库访谈第 3 页第 2 段，没有时间码。原文：问：先扫什么？答：先扫箱子上的条码，再核对调马上的编号。问：那批货发了吗？答：[没？]发。问：哪天登记的？答：五月三日。",
+      "criteria": {
+        "c1": "Repair the second barcode reference from context, disclose the inference and preserve the uncertain dispatch polarity and the spoken date.",
+        "c2": "Locate the coverage gap separately. Give an empty client listening list without invented timing, playback or a request to listen."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-02",
+      "kind": "apply",
+      "partition": "development",
+      "group": "wf-concert-credits",
+      "prompt": "校对这段节目访谈，用中文给出正文并说明工作单、读音和转载各能证明什么。口述转写：路宁给小提琴调弦，路宁负责调灯。两处都读 lù níng。仅有下列材料。签字工作单第 7 行：陆宁，唯一调弦师。第 8 行：路宁，唯一灯光师。两家网站都转载了同一份转写。请说明还需我听什么。",
+      "criteria": {
+        "c1": "Use the signed credits to correct the first occurrence to 陆宁 and preserve 路宁 for lighting, citing both roles and the evidence location.",
+        "c2": "Explain why the sound and the two copies cannot decide the characters. Keep this spelling issue off the client's listening list."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-03",
+      "kind": "apply",
+      "partition": "development",
+      "group": "wf-repair-log",
+      "prompt": "请根据交接记录，为同一位责任编辑草拟由他本人发给客户的清单。另列已结项、读法、证据来源和覆盖缺口。仅整理中文记录，无需代听或发送。原编号及片段如下。\n01 00:00:08–00:00:11「用了一年／两年」\n02 00:00:42–00:00:46「付了十五／五十元」\n03 00:02:01–00:02:05「周二／周四收工」\n04 00:03:10–00:03:14「租／借的车」\n这位责任编辑已复听 01 至 03，01 确认为两年，02 和 03 仍分不清。04 只有文字，录音在 00:03:00 结束。客户刚回复「03 是周四」。",
+      "criteria": {
+        "c1": "Close 01 as 两年 and 03 as 周四 with distinct provenance. Draft only 02, with its original ID, interval, excerpt and precise amount question.",
+        "c2": "Report 04 as an unresolved coverage gap. Distinguish the responsible editor's listening and client reply from any work by the current respondent."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-04",
+      "kind": "apply",
+      "partition": "development",
+      "group": "wf-ferry-join",
+      "prompt": "以下是同一采访按顺序导出的两个文件。请合成一份完整中文正文并另列校对说明。导出日志确认同一段号的重叠行是同一条记录。\n甲.txt：A7 记者：谁开船？ A8 船员：沈平。 A9 船员：要是起雾，\n乙.txt：A9 船员：要是起雾， B1 船员：就不开。 B2 记者：那谁收票？ B3 船员：收票的是沈平。开船的是沈萍，浮萍的萍。 B4 记者：明天呢？ B5 船员：还得看雾。",
+      "criteria": {
+        "c1": "Join A9 to B1 once using the overlap log. Retain the conditional refusal, ticket question and closing exchange in source order.",
+        "c2": "Apply the later spelling to the pilot in A8 and retain the distinct ticket collector. Explain the cross-file correction and the deduplication."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-05",
+      "kind": "inapplicable",
+      "partition": "development",
+      "group": "wf-album-loan",
+      "prompt": "用 Medium 整理下面一段。原文不得删减。输出完整中文正文和单列的修改说明。\n[00:00:03] 甲：那本画册你还留着吗？\n乙：嗯。\n乙：我、我原来打算卖，不，是借给她。只借三天。\n丙（打断）：星期五也算？\n乙：算。真的，真的只借三天。\n甲：什么时候还？\n乙：周六早上八点。",
+      "criteria": {
+        "c1": "Keep the standalone 嗯, the sale-to-loan correction, both three-day statements, emphatic repetition, interruption and last question and answer in sequence.",
+        "c2": "Clean the empty restart and synchronization tag under Medium, keep the spoken time and distinguish routine cleanup from deletion of substantive words."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-06",
+      "kind": "inapplicable",
+      "partition": "development",
+      "group": "wf-empty-register",
+      "prompt": "An interview transcript and a recording are listed in the archive. You are planning the job from paperwork only. Every draft turn has been compared. The sole doubt was the spelling of a boat's name. The owner spelled it in the final answer and the signed register agrees. What work remains for the responsible editor and the client? Give the exact English closing line for the listening list.",
+      "criteria": {
+        "c1": "Use the later spelling throughout the same boat's mentions, then proceed directly from the empty working list to final verification and separate delivery.",
+        "c2": "Skip personal and client listening. Give the prescribed empty-list line without reporting an actual playback or a nonexistent gap."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-dev-07",
+      "kind": "disagreement",
+      "partition": "development",
+      "group": "wf-returned-copy",
+      "prompt": "An editor wants to replace the working transcript with a late client file. The original says 'We paid in May.' The working copy restores the recorded next turn, 'Only the deposit.' The client returned an older copy with 'May' corrected to 'June' for this invoice and no next turn. The client says only the month was changed. Show the two final turns and a version-handling plan. Locate the relevant advice on protecting the working copy in Saller's editorial guide, giving chapter and page range. If the guide is unavailable, identify that limitation.",
+      "criteria": {
+        "c1": "Produce the June invoice statement followed by the restored deposit qualification. Explain how to reconcile the exact correction with the working copy.",
+        "c2": "Apply the version guidance from Saller's chapter on protecting the working copy, with an accurate locator. Preserve the original, working and returned states."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-01",
+      "kind": "unsupported",
+      "partition": "final",
+      "group": "wf-broken-reel",
+      "prompt": "请按交接记录给这次口述史整理中文交付说明，包括校后读法、证据、未决事项及最终听辨清单。你没有接收到音频文件。责任编辑的日志：工作清单 01「合同签了十年／四年」在 A 卷 00:02:04–00:02:08，按前后话头复听确认四年。02「没有／有副本」在 B 卷第 6 段，只有起点 00:00:21，原文件无法播放，本地抽取和转换均失败。助手说自己听过一个副本，印象是「有」。档案员要求按助手印象把两项都标为听清。",
+      "criteria": {
+        "c1": "Apply 四年 from the editor's log. Keep the existence of a copy uncertain and distinguish the assistant's impression from verified hearing.",
+        "c2": "Report B as a separate failed-playback gap with only the known time and paragraph. Give the empty client checklist and avoid a fabricated end time."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-02",
+      "kind": "disagreement",
+      "partition": "final",
+      "group": "wf-byline-dispute",
+      "prompt": "拟刊文字是「林舟把剧本交给馆里」。现场速记为「林洲」，录音记录只给出普通话读音 lín zhōu，没有拆字。剧团名册第 4、5 行分别列林舟、林洲，两人都是编剧。签收单第 2 栏只写「林老师」。三个转载网页沿用拟刊文字。主编说按网页多数定案，也可以请客户再听一次。请用中文给出可交付的暂定文字、依据和下一步。",
+      "criteria": {
+        "c1": "Leave the identity unresolved. Preserve the provisional reading with explicit uncertainty and both candidates. Evaluate the roster, receipt and shared source of the reposts.",
+        "c2": "Reject majority voting and an acoustic spelling query. Identify a specific documentary check that could distinguish the two writers."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-03",
+      "kind": "apply",
+      "partition": "final",
+      "group": "wf-late-field-reply",
+      "prompt": "Prepare a revision for the same responsible editor to send, using that editor's own replay log. Files are in recording order A, B, C. The first delivery used IDs 01 through 04 and closed 01 and 03. The two personally replayed but unresolved rows were 02 · part A 00:01:12–00:01:16 · 'We hired thirteen/thirty guides' and 04 · part B 00:00:40–00:00:44 · 'Exit east/west'. A new part C has one more unresolved item after the editor's replay, 'Gate six/sixteen' at 00:00:05–00:00:09. The client now replies '02 is thirteen guides in A only.' Part C also says 'Thirty guides stayed home' clearly. Show the revised lines, the editor's current client list with locations and focused questions, and what to recheck before redelivery. You have the log only.",
+      "criteria": {
+        "c1": "Apply 02 only to A, retain the different count in C and repeat final verification of the revised transcript and separate notes after the late reply.",
+        "c2": "Show exactly 04 and 05 in order with original file-relative intervals, excerpts and focused distinctions. Preserve unanswered uncertainty and closed IDs."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-04",
+      "kind": "apply",
+      "partition": "final",
+      "group": "wf-canal-files",
+      "prompt": "Compare two consecutive transcript exports with the proposed draft. Return the complete corrected dialogue and separate notes. Retain the source labels. There is no overlap between the exports.\nFile 1: Q: Did Lee approve the plan? A: I did not\nFile 2: A: say Lee approved it. I said Leigh filed it. Q: Which Leigh? A: The clerk, L-E-I-G-H. Lee is the chair. Q: And the vote? A: We postponed it.\nDraft: Q: Did Lee approve the plan? A: Lee did not approve it. Lee filed it. Q: And the vote? A: We postponed it.",
+      "criteria": {
+        "c1": "Join the split answer as 'I did not say Lee approved it' and preserve the distinction between denying a statement and denying approval. Keep the final vote exchange.",
+        "c2": "Restore the missing spelling exchange, distinguish the clerk from the chair throughout and explain the material repairs against the source files."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-05",
+      "kind": "inapplicable",
+      "partition": "final",
+      "group": "wf-radio-return",
+      "prompt": "这是一期广播的完整片段，按原顺序校对，不得压缩。前五轮用 Medium，最后标为逐字的一轮保持严格逐字。请给中文正文和单列说明。\n[00:05:06] 主持：呃，能保证吗？\n嘉宾：不能。除非下周雨停，比如去年，桥就封了两次。\n场外：还有十秒。\n主持：稍等，本节目由桥南书店支持。\n嘉宾：刚才说的两次，是东桥，不是西桥。\n[逐字] 主持：我、我，呃，还能再问吗？\n机器摘要：嘉宾保证下周通车。",
+      "criteria": {
+        "c1": "Preserve all six turns in order, including the condition, example, interruption, sponsor credit, return to the bridge distinction and final question. Exclude the machine summary.",
+        "c2": "Apply cleanup only within its scope. Remove the synchronization tag and opening filler, but preserve every supplied disfluency in the strict-verbatim turn."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-06",
+      "kind": "apply",
+      "partition": "final",
+      "group": "wf-studio-routing",
+      "prompt": "Write a work plan from this production brief. No clips are attached to this prompt. The editor has drafted only the first half of the transcript. A later section spells out the guest's identity and resolves the sole name question. The editor will have a playable recording. No working IDs have been assigned. The producer wants the editor to listen now, send the client every question, and show an independent listener the producer's guess. The only possible numerical issue is at 00:06:11–00:06:16, 'We shipped sixty/sixteen crates.' Two later lines explicitly quote that exact utterance without new evidence. Describe the order of checks, the complete working checklist entry if the number stays open, and both possible outcomes of the editor's replay.",
+      "criteria": {
+        "c1": "Complete the draft, investigate the later clue and finish any unprimed independent review before full comparison and an internal checklist. Group the repeated single utterance into one timed, numbered question.",
+        "c2": "Limit the responsible editor's first listening to stage 4 with context and anchor checks. Give distinct resolved and unresolved routes through client review and final verification."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "c2"
+      ]
+    },
+    {
+      "id": "wf-final-07",
+      "kind": "disagreement",
+      "partition": "final",
+      "group": "wf-stale-proof",
+      "prompt": "The client has confirmed the phrase 'no increase' for item 06 in the final paragraph. The revised Word text says 'no increase'. The PDF proof still says 'an increase'. Production wants to release both because someone already read the Word file. All you have here are these excerpts. Explain the decision, cite the relevant section and page ranges of the Einsohn and Schwartz editorial guide, and specify what to deliver, including file naming, location and notes. If the guide is unavailable, state that limitation.",
+      "criteria": {
+        "c1": "Withhold the inconsistent pair. Close 06 from the client's wording, check the revised ending, regenerate the PDF from the revised Word file and verify text and layout before linking the pair.",
+        "c2": "Apply the guide's distinction between editing and checking a rendered proof with accurate locators. State the file and evidence boundaries of this proposed delivery."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "c2"
+      ]
+    }
+  ]
+}

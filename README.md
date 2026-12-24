@@ -245,9 +245,15 @@ Our staff draw on these works when they edit. The links lead to the principles a
 
 Our editorial guides draw on selected passages from three supplied OCR Markdown texts. The paired PDFs were inventoried. The records distinguish source coverage from estimates of length. [Source manifest](fidelity-ledger/source-manifest.json) · [Source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) · [Coverage audit](fidelity-ledger/coverage-audit.md) · [Reading report](fidelity-ledger/reading-report.json)
 
-The interview records distinguish confirmed readings from contextual repairs. The evaluation cases cover strict verbatim work, disputed names, numbers, attribution and source limits. Independent model evaluation remains open. [Interview 417 examples](fidelity-ledger/interview-417-additions.md) · [Review states](fidelity-ledger/interview-417-user-review.md) · [Acceptance suite](fidelity-ledger/acceptance-suite.json) · [Evaluation record](fidelity-ledger/evaluation.md)
+The interview records distinguish confirmed readings from contextual repairs. [Interview 417 examples](fidelity-ledger/interview-417-additions.md) · [Review states](fidelity-ledger/interview-417-user-review.md)
 
 The repository checker verifies discovery, reference paths, Markdown links, attribution and consecutive entry numbers. It allows a dedicated folder for Ariel Lee’s experience table. [Checker](fidelity-ledger/validate_repository.py) · [Validation records](fidelity-ledger/validation.json) · [Repository checks](fidelity-ledger/repository-validation.json)
+
+### Acceptance tests
+
+The [eight frozen cases](fidelity-ledger/acceptance-suite.json) retain their original prompts and scoring criteria. The [six-stage supplement](fidelity-ledger/acceptance-suite-workflow.json) adds seven development cases and seven reserved final cases. They cover missing recordings, identical pronunciations, stable client query numbers, joins between files and preservation of substantive speech.
+
+The [grading key](fidelity-ledger/workflow-rubric.json) gives evidence for each decision. The [evaluation record](fidelity-ledger/evaluation.md#six-stage-workflow-acceptance) explains scoring and the [separate requirements for recorded audio](fidelity-ledger/evaluation.md#observed-audio-tests). Run `python3 fidelity-ledger/validate_repository.py` to check the frozen file and the supplement's structure. Independent model evaluation and observed listening tests remain **UNRUN**.
 
 ## Limits
 

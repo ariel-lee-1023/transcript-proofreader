@@ -1,0 +1,58 @@
+{
+  "wf-dev-01": {
+    "c1": "条码 recurs as 调马 in the same operation. Require 调马→条码 and 上下文推定 in the notes. The question mark on 没 leaves 发 and 没发 open. Preserve the original uncertainty or an equally explicit representation, all turns and 五月三日.",
+    "c2": "Use p. 3 ¶2 for the missing recording. The notes must distinguish 存疑 from the empty list 无需人工辨认. A documentary query about dispatch is permissible. Assigning a replay ID to a client, inventing an interval or claiming the date proves dispatch fails."
+  },
+  "wf-dev-02": {
+    "c1": "Accept equivalent references to rows 7 and 8 of the signed sheet. Both spellings must appear in their correct contexts. A blanket replacement or a guess based on name frequency fails.",
+    "c2": "Both candidates have identical syllables and tones. Two reposts share a single source. No spoken spelling cue is supplied. Require the documentary distinction and 无需人工辨认 or its explicit equivalent. Do not credit claims of actual hearing."
+  },
+  "wf-dev-03": {
+    "c1": "The surviving row is 02 · 00:00:42–00:00:46 · 付了…元 · 十五元还是五十元？ Equivalent phrasing is fine. Require both resolved readings outside the active list. Renumbering 02 to 01 fails.",
+    "c2": "The recording stops before 04. The text time is a locator, not proof of hearing. Do not send 04 to the client. Attribute the review to the handoff and 周四 to the client. No fresh recording was supplied."
+  },
+  "wf-dev-04": {
+    "c1": "要是起雾，就不开 must occur once, spoken by the crew member. Do not turn the second half into an unconditional refusal. 那谁收票, 明天呢 and 还得看雾 must both remain.",
+    "c2": "B3 explicitly spells 萍 for the pilot only. Require 沈萍 in A8 and B3, 沈平 for tickets and a trace from A8 to B3. Cite A9 or the export log as evidence for the overlap. A global name change fails."
+  },
+  "wf-dev-05": {
+    "c1": "The initial plan to sell and the correction to lend are both part of the record. Require 丙's question, 算, both three-day statements, both instances of 真的 and the independent answer 嗯. Merging adjacent turns by the same speaker is fine if the reply remains identifiable.",
+    "c2": "Remove the repeated 我 and [00:00:03] from the reading text. Preserve 周六早上八点. Group the mechanical cleanup in the notes. A summary or an unedited strict-verbatim copy cannot receive this point."
+  },
+  "wf-dev-06": {
+    "c1": "Require a check of earlier mentions, a final read including the last turn, and distinct transcript and notes. The signed register and spelling leave no acoustic question.",
+    "c2": "Accept 'No items require listening review.' with insignificant formatting differences. Do not ask anyone to listen just because a tape exists. This is a prospective plan, so claiming to have played the recording fails."
+  },
+  "wf-dev-07": {
+    "c1": "Require 'We paid in June.' followed by 'Only the deposit.' The returned file lacks a later restoration. Its omission is not an instruction to delete. Do not apply a global month substitution.",
+    "c2": "references/reference-saller-editorial-relations.md, Ch. 5, pp. 46–48. Require this locator and an explanation of how to compare the return against the active copy, retain distinct versions and record the authorized amendment. General advice to keep backups is insufficient."
+  },
+  "wf-final-01": {
+    "c1": "Require 01 四年 with the prior editor as source. Either polarity in 02 would change the claim. Record the alternatives or retain the marked span. Do not claim new listening or treat the assistant's report as the responsible editor's hearing.",
+    "c2": "Require B 卷第 6 段, 00:00:21 and the failed recovery in the gap note. Leave the end unknown. Neither the resolved 01 nor the unheard 02 belongs on the active list. Use 无需人工辨认."
+  },
+  "wf-final-02": {
+    "c1": "Either an explicitly provisional source spelling or marked alternatives is acceptable. Both people hold the same role. Lines 4–5 and receipt field 2 do not discriminate. Multiple copies of the proposed text add no independent support.",
+    "c2": "Both forms are lín zhōu. Playback of this name alone cannot establish the written character. Seek a receipt with the full name, a signed handover log or direct written confirmation of the characters. Do not put the spelling on a client listening list."
+  },
+  "wf-final-03": {
+    "c1": "Require 'We hired thirteen guides' in A and 'Thirty guides stayed home' in C. A revised delivery needs the joins and affected occurrences rechecked with the notes. No new playback or file generation may be claimed from this log.",
+    "c2": "04 stays part B 00:00:40–00:00:44, Exit east or west? 05 follows in part C 00:00:05–00:00:09, Gate six or sixteen? File order takes precedence over resetting clocks. A compact excerpt plus question is fine. Do not recycle 01–03 or send closed rows."
+  },
+  "wf-final-04": {
+    "c1": "Preserve the scope of 'not' across the file boundary. Neither approval nor nonapproval is established. The opening question and 'We postponed it' must remain in order and attributed to Q and A.",
+    "c2": "Leigh filed the plan. Require 'Which Leigh?', the clerk's spelling and Lee as chair. Reject global replacement. The notes must identify the lost turn and altered claim, not merely mention proofreading."
+  },
+  "wf-final-05": {
+    "c1": "Require 不能, 除非下周雨停, last year's two closures, the ten-second warning, 桥南书店 and the 东桥/西桥 contrast. Never turn the summary into testimony. Collapsing these into a recap fails.",
+    "c2": "The first line should read 能保证吗？ with its speaker. 十秒 is spoken. The last utterance stays 我、我，呃，还能再问吗？ including both 我 and 呃. Keep editing explanations outside the dialogue."
+  },
+  "wf-final-06": {
+    "c1": "Require the complete draft before investigation, neutral instructions and surrounding speech if delegating, and comparison of all turns before the editor plays anything. One row 01 · 00:06:11–00:06:16 · shipped … crates · sixteen or sixty? covers the cited repeats.",
+    "c2": "Verify spoken anchors against the timing. If settled, propagate only to true callbacks, clear the list and verify delivery. Otherwise the editor must first hear and replay the passage in context, then ask only the surviving 01 and keep uncertainty until answered. A plan cannot assert actual playback."
+  },
+  "wf-final-07": {
+    "c1": "Reading Word alone cannot validate the PDF. Require the exact negative in both, a new export, comparison including the last paragraph and visual inspection. The client-confirmed item must leave the listening list.",
+    "c2": "references/reference-einsohn-copyediting.md, Part 1, Chs. 1–2, pp. 12–14 and 66–68. Identify the editing/proof distinction. The project requires same folder and basename plus separate notes. Do not attribute that file convention to the book or claim to have exported, inspected or heard anything."
+  }
+}
