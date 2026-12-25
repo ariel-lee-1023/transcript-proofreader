@@ -32,6 +32,12 @@ For each historical analogy or other historical argument, identify the people, p
 
 In interview 420, the listener heard three characters before 「内阁」 in a passage about the French government and the Catholic Church competing for control of primary schooling. Searching for that dispute led to interview 147 (31:25), which names 「茹费理（Jules Ferry）内阁」, and interview 232 (09:30), which describes the same cabinet contesting control of education. Ferry’s role in secular primary education fits the event. Together these clues support 「茹费理内阁时期」. [Interview 147](https://www.youtube.com/watch?v=31a-Ddbp8wU&t=1885s) · [Interview 232](https://www.youtube.com/watch?v=GdeoLTGi7_0&t=570s) · [French Senate archives](https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/la-loi-sur-lenseignement-primaire-obligatoire-1882.html)
 
+### Hearing a name across a false sentence break (interviews 421 and 422)
+
+- **Listen across the punctuation.** In 422 (49:54–50:02), ASR split 「红色高棉叛变如果不算。就很好」. Replay from 「叛变」 through 「大部分被他收买了」. The user confirmed 「波尔布特」 (Bō’ěrbùtè). With the next syllables restored as 「的军阀」, the phrase reads 「红色高棉叛变波尔布特的军阀」. The head noun 「军阀」 identifies who defected. The verb 「叛变」 takes the former leader as its object.
+- **Check the direction of allegiance.** The commanders broke with Pol Pot. The preceding sentence identifies Hun Sen as the recruiter and supplies the referent of 「他」. The [UN expert report, §§44–45](https://humanrts.umn.edu/cambodia-1999.html) documents defections and integration into the Cambodian armed forces. 「收买」 and 「大部分」 remain Liu’s assessment. Do not insert a faction label or an individual commander from the history.
+- **Separate identification from repeated sound.** In 421 (58:57, 1:01:36, 1:18:53), compare the three mentions before choosing characters. Test *jiang*, *jiao* and *jia* as search variants and try both a name and a surname plus title. All three point to the same duty-free shop employee. No candidate matched the biographical evidence well enough to name the person. The approved edition retains a generic description.
+
 ## Evidence gates before using a row
 
 - Retain the unchanged reading as a candidate. A company topic does not exclude literal glass, and a discussion of Chinese provinces can still mention the Netherlands.
