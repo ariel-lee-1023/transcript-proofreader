@@ -66,7 +66,7 @@ A clock time spoken aloud belongs in the transcript. A timecode that helps locat
 
 If a speaker says a rate rose from four percent to five percent and calls it a one percent increase, preserve the spoken words. The notes can flag the difference between a percent and a percentage point.
 
-For a final Word document, the skill calls for a matching PDF exported from the same version, with the text and page breaks checked. Export and inspection depend on the tools available.
+If you request both Word and PDF, the PDF comes from the final Word version. The checks cover the text and page breaks in the exported file. Export and inspection depend on the tools available.
 
 See the [references by stage and scenario](SKILL.md#loading-depth-by-stage-and-scenario) for guidance on copy editing, oral history and queries.
 
