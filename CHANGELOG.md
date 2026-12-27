@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-27 — Check the revised references and speaker examples
+
+- Revisited three editorial books against their matching editions. The [edition review](fidelity-ledger/edition-review-2026-12-27/README.md) traces each change to the relevant chapter or catalog entry.
+- Verified all 270 entries in the speaker table for numbering and checked the file digests and size estimates for the revised library. The 31 entries from interview 419 distinguish five confirmed readings from 26 editorial decisions.
+
+### 2026-11-30 — Apply interview 419 corrections
+
+- Recorded the confirmed party name, double negative, recall campaign, place name and Marshall Plan in Ariel Lee's speaker-pattern reference. Added guidance on following the subject across clauses, checking the scope of negation, and narrowing requests for audio review.
+
 ### 2026-11-19 — Record interview 418 corrections and their sources
 
 - Added entries 133–137 with user-confirmed wording and original segment times. The alliance passage at 01:05:28 records the full phrase containing 反而.

@@ -84,3 +84,19 @@ The pre-existing local AGENTS.md addition about paired Word/PDF delivery is pres
 The user returned 格兰特, 坦慕尼社, 新英格兰 and 王谢门第 for replay items 01–04, plus the full reading 反而跟共产党结成联盟 for 01:05:28–01:05:35. Rows 133–137 of the [experience table](../references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md) pair these readings with the observed wording under 原文 in the supplied 得到大脑 export. The confirmations establish the user's chosen text for five passages. The assistant checked the written transcript only. Row 137 preserves the turn of phrase and leaves the separate interview 417 decision in row 100 intact.
 
 The follow-up review covered all 677 source segments. Entries 138–239 collect 102 further context-supported corrections. Each row pairs the written ASR with the edited reading and a speaker/time locator. Repeated source forms for the same term can share a row. The January 29, 2024 interview supplies a parallel for 印第安纳波利斯 and urban construction. Interview 159 supplies the 杨洁篪 comparison, and interview 404 supplies the Dukakis nomination example. The two occurrences of 哈吉斯 in different election contexts illustrate why the referent must be resolved locally. The assistant did not independently check the episode audio.
+
+## Interview 419 evidence — 2026-11-30
+
+The first source was the timed transcript of interview 419 exported on November 30. The user later supplied an optimized text and individual corrections. Both written versions derive from the same interview. Agreement between them can help locate a passage, and the optimized text sometimes introduces a different error. The assistant did not hear the recording. The evidence for each entry in the [experience table](../references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md) refers to the specific passage.
+
+| Entry | Written source | User decision and scope |
+|---|---|---|
+| 240 | 国民党按照他的选举逻辑 | The user supplied 民进党按照它的选举逻辑. The political party is the subject of the sentence. |
+| 241 | 对解放军做审查，不是对白局长做 | The user supplied the entire clause 对解放军做审查，不可能不对白区党做. The double negative carries the comparison with the preceding 镜像. |
+| 242 | 大范围新就业啊，干脆分裂 | The user identified the event as 大罢免. Their correction establishes the event name only. The surrounding condition still depends on the transcript and editorial judgment. |
+| 243 | 特拉比松达 and, in a later segment, 四大指数 | The user supplied 特拉比松 for the damaged second mention. The first mention keeps its intelligible transcribed form 特拉比松达. The words adjoining the second mention have their own evidence. |
+| 244 | 马昊计划 | The optimized text gives 马歇尔计划, which the user explicitly accepted and cited as a reading that the editor could settle directly. |
+
+Rows 245–259 record 15 editorial decisions from the first replay list, including readings retained, inferred or still open. Rows 260–270 add eleven cases from the same episode. For example, an earlier use of 廉颇思赵卒 supports the speaker’s wording in row 249. Row 252 retains the two negations in the description of a 泥足巨人. Row 269 distinguishes the speaker’s attribution to 周处’s family from the corresponding passage in the biography of 丘灵鞠 in the *Book of Southern Qi*. These cases carry their individual evidence and review status.
+
+For row 245, the Central Election Commission records Lien Chan and James Soong as joint nominees for the March 20, 2004 election. Both supplied transcripts give 2024 for the comparison. The editor retained the transcribed year and documented the discrepancy. See the Central Election Commission’s [election chronology](https://web.cec.gov.tw/central/article/19170) and [official record of the eleventh election](https://web.cec.gov.tw/old_upload/0/1000/attach/24/pta_10560_6184587_80856.pdf#page=122).

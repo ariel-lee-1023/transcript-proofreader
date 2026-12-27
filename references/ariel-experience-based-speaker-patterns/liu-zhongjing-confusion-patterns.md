@@ -7,7 +7,7 @@ description: Ariel Lee's experience-based candidate readings and terminology for
 
 **Compiled from experience by: Ariel Lee.** The user confirmed this attribution on 2026-10-30. This is Ariel Lee's own proofreading experience summary, not a book by Liu Zhongjing, not his authored guidance or endorsement, and not material derived from the three editorial books.
 
-**Revision:** 2026-11-19. Entries 1–80 retain their IDs and candidate pairs. Interview 417 user confirmations occupy entries 81–125 and its provisional contextual repairs occupy 126–132. Entries 133–137 record user-confirmed readings from interview 418. Entries 138–239 record further corrections supported by context.
+**Revision:** 2026-11-30. Entries 1–80 retain their IDs and candidate pairs. Interview 417 user confirmations occupy entries 81–125 and its provisional contextual repairs occupy 126–132. Entries 133–137 record user-confirmed readings from interview 418 and 138–239 record its context-supported corrections. Interview 419 user confirmations occupy 240–244. Its editorial readings and decisions occupy 245–270.
 
 **Evidence status:** The previous header recorded a 2026-07-01 version, 2026-07-13 additions from interview 398, user-reviewed confidence labels, and later 军化 / 军阀 and 之纳粹 / 支纳粹 additions. That history is preserved as a prior annotation, not independently revalidated here. The underlying audio, per-occurrence corrections, recurrence counts and calibration data were not supplied in this repository maintenance run. “High-frequency,” “high confidence” and “standard” in inherited entries therefore describe prior experience or terminology preferences; they are not measured probabilities, universal standards or proof about a new occurrence.
 
@@ -330,6 +330,56 @@ These entries record editorial readings from the November 18 interview. The spea
 | 237 | 白市长 / 白象 / 白旭朗 / 白衣党 | 白区党 | bái shì zhǎng / bái xiàng / bái xù lǎng / bái yī dǎng → bái qū dǎng | 刘仲敬，01:29:50、01:30:35、01:31:24、01:32:20 | 几个片段连续比较同一组织和解放军的财务、动员能力，与前文明说的「白区党」相接。 |
 | 238 | 培洛系 | 佩洛西 | péi luò xì → pèi luò xī | 刘仲敬，01:30:54 | 第649段明确说这位人物访问台湾，两个片段都在谈该次访问时的军演。 |
 | 239 | 大大点史记 | 大罢免时期 | dà dà diǎn shǐ jì → dà bà miǎn shí qī | 刘仲敬，01:31:11 | 与现时竞选动员作比较，第504及509–510段明确谈大罢免时的出资。 |
+
+## Interview 419 user-confirmed readings — 2026-11-30
+
+The first column of text quotes the raw transcript. Item numbers such as 05 refer to the first replay list for this interview. The user provided the readings in the third column. Confirmation extends only to the words or scope specified in each row. Times locate the original segments. The review used written materials.
+
+| # | Observed form | User-confirmed reading | Approx. Pinyin of changing words | Original segment / replay item | How to recognize this occurrence |
+|---|---|---|---|---|---|
+| 240 | 国民党按照他的选举逻辑 | 民进党按照它的选举逻辑 | guó mín dǎng → mín jìn dǎng | 00:15:57，05 | 先回到地方选举的胜方。讲者把该党为2028年取得的短期优势与它在南台湾的长期组织弱点相比较，下段又明说民进党「虽然是赢了，赢得并不光彩」。确认限于句首主语。后一句确有「南台湾的国民党」，其后的残句另作存疑；不能整段对换党名。 |
+| 241 | 对解放军做审查，不是对白局长做 | 对解放军做审查，不可能不对白区党做 | bù shì → bù kě néng bù；bái jú zhǎng → bái qū dǎng | 00:37:55，09 | 上一句称解放军为白区党的「镜像」，这里用同一动词比较对两个组织的做法。保留「审查」；「不可能不」表示同样会做，单留「不是」会把判断反转。该句由用户给出，可与#209、#237的组织名称连读。 |
+| 242 | 大范围新就业啊，干脆分裂 | 大罢免（事件名） | dà fàn wéi → dà bà miǎn | 00:28:34，07 | 先讲有限经费用来防止国民党分裂，紧接着追溯2014年的风险。第418期「像上次大罢免，实在是花了很多钱强行维持住的」说的是同一笔政治开支，参#213、#239。用户只确认「大罢免」；「一输，就要……」等条件句措辞另按上下文推定。 |
+| 243 | 特拉比松达／收复军事，海尼堡四大指数呢 | 特拉比松 | tè lā bǐ sōng dá → tè lā bǐ sōng；sì dà zhǐ shù 为后一次受损词串 | 00:58:43、00:59:23，15 | 第一次紧接「君士坦丁堡和」，下一段重说收复拜占庭疆土。前一次清楚转出的「特拉比松达」保留。清单15所指的第二处，按两城并列的结构和用户给出的「特拉比松」复原；两地名之间的连词属上下文推定。 |
+| 244 | 马昊计划 | 马歇尔计划 | mǎ hào jì huà → mǎ xiē ěr jì huà | 00:35:26，08 | 用户在这一轮之前已明确计划名，优化稿也写「马歇尔计划」。前句所举年份、英美援苏与该计划之间的史实关系可另记校外说明，不能据此把专名改成另一援助项目。 |
+
+## Interview 419 editorial readings and first-review decisions
+
+Rows 245–259 revisit the first replay list. Rows 260–270 illustrate other reusable decisions from the same interview. A quoted “优化稿” is the edited text supplied for comparison. It can expose a date boundary, a scope error or an alternative reading. Shared unusual errors and entire identical sentences show why agreement between the two texts cannot count as two independent hearings. All readings below retain their stated editorial status.
+
+| # | Raw transcript (optimized variant where relevant) | Reading or decision | Approx. sound clue, where useful | Original segment / replay item | Evidence and limit |
+|---|---|---|---|---|---|
+| 245 | 国民党和亲民党在2024年的和 | 保留转录年份；史实另注2004年 | èr líng èr sì／èr líng líng sì | 00:04:26，01 | 国亲共同推荐连战、宋楚瑜是在2004年，本期00:32:02另提陈水扁在2004年险胜。两份转写此处均为2024，选举史料可核年份，却不能证明讲者口述的数字。此类考异可写编辑说明。参见中央选举委员会的2004年总统选举记录，链接见来源台账。 |
+| 246 | 属于建设程度很多 | 暂取「属于侥幸的成分很多」 | jiàn shè chéng dù／jiǎo xìng de chéng fèn | 00:09:10，02 | 主持人刚接完「表面性的」，讲者继续评价胜选有多少来自自身经营。两份文字都保留原来的生硬搭配。「侥幸」是语义推定，精确措辞证据弱；其差异只涉及如何形容同一判断时，可留外注。 |
+| 247 | 陈述史记，观众脑／这不容易幕后经营 | 暂取「成熟时期的民众党」；保留「不容易」 | chén shù shǐ jì／chéng shú shí qī | 00:11:17，03 | 前句希望新第三党少反对民进党，后文以已拥有自己班底的民众党作对照。新、老第三党的区别支持所指。两稿的「不容易」与「需要幕后经营」可以同时成立；不能仅凭策略似乎合理就删除「不」。 |
+| 248 | 比他自己跟要老的多 | 比他自己还要老得多 | gēn yào lǎo／hái yào lǎo | 00:13:25，04 | 两稿都保留了众多国民党诸侯比蒋万安「老」这个比较，优化稿把比较句补顺。「根要牢」会添加原句没有说出的比较尺度。按较小改动处理即可。 |
+| 249 | 廉颇思赵主（优化稿「廉颇思赵」） | 廉颇思赵卒 | zhào zhǔ → zhào zú | 00:23:53，06 | 同一句紧接「在楚国得不到赵国的边军」。讲者在《刘仲敬Twitter系列重要讲话》10、12两次逐字用「廉颇思赵卒」，谈到军队协作和将领换了士兵的处境。《史记》的「我思用赵人」可核典故，正文保留讲者自己的措辞。后半「发不出人／力」没有同等证据。 |
+| 250 | 先保陵园 | 先保宁远 | líng yuán → níng yuǎn | 00:37:14，09前半 | 凤阳皇陵已在前一个选项，与它相对的是关外防务，此后接与北方议和及大运河。明末辽东重镇宁远符合地点与两项开支的区别。用户对下一段「审查」的确认不延及这个地名，仍记上下文推定。 |
+| 251 | 袁崇焕、周濂 | 袁崇焕、周延儒 | zhōu lián → zhōu yán rú | 00:39:25，10 | 讲崇祯反复清洗自己一度信任的大臣，上段刚说到频繁换相。周延儒的身份、遭遇与残存读音相合，可与《明史·周延儒传》对照。两稿均没有清楚转出最后的「儒」。 |
+| 252 | 以沙皇俄国不可能，或者是大帝国不可能的方式 | 保留两处「不可能」及「大帝国」 | bù kě néng（两次） | 00:50:40，11 | 比较的是把资源集中到头部的方式，随后转到接触头部、泥足的人产生不同印象。不能凭宏观类比将两个否定改成肯定，也不足以把「大帝国」补成某一个特定王朝。 |
+| 253 | 英格拉姆呢 | 暂取「英特纳雄耐尔」 | yīng gé lā mǔ ne／yīng tè nà xióng nài ěr | 00:52:06，12 | 讲者正在列举不因一时挫败而改变的口号，前后都是共产主义和「一定要实现」。这是《国际歌》音译句的语境还原，正文不从歌词补写整句。 |
+| 254 | 香港的范斯 | 暂取「香港的泛民」，具体身份存疑 | fàn sī／fàn mín | 00:54:44，13 | 此处把自由民主终会胜利的说法归给香港的一方，当句不足以坐实具体人名。两稿同作「范斯」。如准确引语归属关系到使用，集中核这一个称呼，不必请人重听整段思想论证。 |
+| 255 | 当年的19212年／短暂的，可能好结束以后 | 1921、1922年／短暂的、可能会好一些的阶段结束以后 | 一九二一、二年；kě néng hǎo | 00:57:33、00:58:18，14 | 优化稿把口头连报的年份拆开，并保留一个短暂的好转阶段。下一句说「又会产生出很坏的政权」，限定的是好转会结束。「可能性结束」会改掉原来的对比。这是相互衔接的两处断词，没有用户核音确认。 |
+| 256 | 叶金（优化稿「叶卡捷琳娜」） | 暂取「叶利钦」 | yè jīn／yè lì qīn | 01:09:23，16 | 例子是既有政权瓦解后尝试建立民主政体的人。讲者他处用叶利钦举苏联解体之例。叶卡捷琳娜不符这个角色，优化稿补全俄国姓名并不能证明身份；正文所取的叶利钦仍属推定。 |
+| 257 | 像1949年打江山一样 | 保留「1949年打江山」 | dǎ jiāng shān | 01:11:27，17 | 后文讲战败者向台湾要求撤退，年份属口头类比。两稿均有这个完整词组，语境没有足够音节补出某位蒋姓人物。保留有意义的原句即可。 |
+| 258 | 大幅明扩注税的／大数民国／大布什民国（优化稿末处「大俄罗斯」） | 大蜀民国之类的／大蜀民国 | dà fú míng kuò／dà shù mín guó → dà shǔ mín guó | 01:12:57、01:13:51、01:15:01，18 | 三次都是讲者以自己一方可能建立的政权为例，中间用乌克兰人民共和国类比。跨段回指比优化稿把最后一处改成俄罗斯更强。「之类的」属最小衔接，不能据此另加一个「诸夏」实体。 |
+| 259 | 俄罗斯的形成……学国……俄罗斯形成（优化稿「俄罗斯的附庸国」） | 俄罗斯的行省；「学国」暂取「协约国」 | xíng chéng → xíng shěng；xué guó／xié yuē guó | 01:14:26，19 | 「形成」三次与独立国家对举，支持行政区划「行省」。「附庸国」改变政治地位。下一句列1919年的英法和波兰，可为「协约国」提供候选，但中间残词的证据弱于三次重现的「行省」。 |
+| 260 | 一带一路 | 一代一线 | yí dài yí lù → yí dài yí xiàn | 00:14:09，解释「一代」 | 同一讲者在第418期逐字问「什么叫‘一代一线’？」，接着释为年轻一代和基层一线。本期问句后也立刻解释「一代」为新生代。优化稿和智能总结沿用「一带一路」，连贯的讲者自释比衍生稿的一致性更具辨别力。参#210的基层释义。 |
+| 261 | 罗斯福民主党（优化稿「罗诉民主党（Ross Perot）」） | 保留「罗斯福民主党」 | luó sī fú／luó sù | 00:18:16，苏联垮台与政党兴衰 | 原转写清楚且有意义。新稿添加具体英文姓名，和本句所指的民主党政治传统不合。更具体的外文注释也可能是误补。 |
+| 262 | 南粤能够和／南北难以难以联合 | 蓝白能够合／蓝白难以联合 | nán yuè／lán bái；nán běi／lán bái | 00:04:26、00:32:36 | 两处都接国民党、民众党在总统选举是否联合的条件。「南粤」在00:50:40谈台湾政治阵营时却指蓝营。同一误形需按当句主体分别判定。 |
+| 263 | 白市场和人民表，黄金／白区长跟人民银行（优化稿「白手套和民进党」「白手套跟人民行」） | 白区党和人民解放军 | bái shì chǎng／bái qū dǎng；后一长串须跨段识别 | 00:30:31、00:31:27 | 两组经费比较先说两年后是否下滑，再分别举军费、统战费的状况，00:35:26及00:37:55又把两者并举。财务话题不足以引入中央银行；「白手套」在别处当然可能就是中间人。参#7、#8、#209、#237。 |
+| 264 | 齐飞 | 秦晖 | qí fēi → qín huī | 00:54:10、01:12:14 | 前者说某人对台湾与中国民主的意见，后者明确说「亲口当着面对秦晖」并回忆两人对谈。在同一论点中回找讲者再次指名，比从同音姓氏列人名更有效。 |
+| 265 | 下下的远征／小S下远征 | 小亚细亚远征 | xià xià／xiǎo S xià → xiǎo yà xì yà | 00:58:43、01:09:58 | 同段给出奥斯曼解体、希腊远征、凯末尔、从当地撤走的东正教徒。把两个受损的音串放回同一事件，避免把「小S」解释成人名。与#243是同一地理线索。 |
+| 266 | 小猫的繁殖 | 小猫两三只 | xiǎo māo de fán zhí → xiǎo māo liǎng sān zhī | 01:12:57，独派人数 | 讲者在谈同一大蜀民国例子时用过「小猫两三只」。这里紧接「涨几十倍」「能看见的极少数」，讨论初始人数，不能因为邻近有生育、收养话题就解释成繁殖。 |
+| 267 | 大根高尼 | 大格列高利 | dà gēn gāo ní → dà gé liè gāo lì | 01:08:02，罗马与拜占庭 | 由罗马教皇、对东方皇帝的忠诚、后来加冕查理曼的时间递进锁定早期人物，再用《刘仲敬文选》第六卷核讲者对格列高利一世的译名。不能把随后提到的加冕动作移到他本人名下。 |
+| 268 | 苏联建起了自由民主／它的失败并不能证明共产主义不会失败 | 苏联解体了，自由民主……／它的失败并不能证明共产主义会失败 | jiàn qǐ le／jiě tǐ le；bù huì／huì | 00:53:35、00:54:10 | 先以苏联解体为既有事件，再谈不同信仰如何解释失败。检查「不能证明」的宾语及下一句抗战的类比。#241需要恢复双重否定，此处却需去掉宾语中的多余否定；两句各有自身证据。 |
+| 269 | 雇佣和王老／雇佣引创人／学他的祖坟 | 顾荣和王导／顾荣引伧人／掘他的祖坟 | gù yōng／gù róng；chuàng rén／cāng rén；xué／jué | 00:44:04、00:44:54，东晋类比 | 前后同讲渡江人士和江南士族。《南齐书·丘灵鞠传》里的「顾荣忽引诸伧渡」和掘顾荣冢能互相定位。书面记载可帮助恢复姓名、动词；当讲者另归于周处家人，应保留其口头归属，在说明中区分。 |
+| 270 | 每周到月通通给我滚蛋 | 美洲岛以外，统统给我滚蛋 | měi zhōu dào yuè／měi zhōu dǎo yǐ wài | 01:02:44，美国收缩 | 第410期在同一台积电与美国战略收缩的设想中用「美洲之外全都滚蛋」。旧例可定位被排除的地域，本期「岛以外」等精确音节仍属上下文推定。 |
+
+### How to narrow a replay request
+
+- **Build the evidence before asking for replay.** If a proposed subject conflicts with later sentences, follow the same party, quotation, location or time period across the next timestamp. Record the precise scope of a user correction. In #240 the user settled the opening subject only. In #242 the event is settled while the condition is inferred. In #243 the first mention supplies the two-place construction needed to read the damaged second mention.
+- **Keep the listening request proportional.** A source discrepancy belongs in the editing notes (#245). An idiom supported by the speaker’s writing can be restored (#249). An intelligible comparison can stand (#248, #257). If a remaining choice changes the attributed person or political entity (#254, #256, #259), isolate the few distinguishing syllables and retain the original replay ID. An editorial cut provides no evidence about the omitted words. Count only questions that can still change an in-scope reading.
 
 ## Additional Core 姨学 / Liu Zhongjing Terminology (Standard Forms)
 

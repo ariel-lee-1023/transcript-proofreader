@@ -2,7 +2,7 @@
 
 This review compares the working references at `8412801641e32704ba9e6dd0ea2e7dfb17e6fdb4` with the editions identified in the [reading ledger](reading-ledger.json). Each title opens a table of decisions with locations in the original and the corresponding heading in the revised reference.
 
-The [repository checks](repository-checks.json) describe the published files. These three supplied Markdown editions are new witnesses. Their companion PDFs match the previously recorded copies. The guide’s opening conditions belong to the printed edition and do not establish current permission. The review covers editorial decisions on text. It does not measure hearing or certify a recording.
+The [repository checks](repository-checks.json), [library checks](published-check.json) and written exercises in this directory describe the three-book revision at `6ef45d57d28905e158f46e4f61db7e798db30208`. The speaker table then had 239 entries. The [current repository report](../repository-validation.json) and [current library report](../validation.json) include interview 419. These three supplied Markdown editions are new witnesses. Their companion PDFs match the previously recorded copies. The guide’s opening conditions belong to the printed edition and do not establish current permission. The review covers editorial decisions on text. It does not measure hearing or certify a recording.
 
 | Work | Units | Earlier body / file | Revised body / file | File comparison band | Position |
 | --- | ---: | ---: | ---: | ---: | --- |

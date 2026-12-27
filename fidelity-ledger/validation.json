@@ -1,7 +1,5 @@
 {
-  "errors": [
-    "references/ariel-experience-based-speaker-patterns/ — references/ holds one flat reference file per book; no per-book folders"
-  ],
+  "errors": [],
   "warnings": [],
   "facts": {
     "skill_root": ".",
@@ -14,14 +12,20 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4212,
+    "guides": {},
+    "tables": {
+      "ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": 21383
+    },
+    "aliases": {},
+    "support": [],
+    "master_body_tokens": 4175,
     "master_budget": 3875,
     "master_capabilities": 7,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-einsohn-copyediting.md": {
-        "tokens": 6333,
+        "tokens": 9486,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -31,17 +35,17 @@
         "budget": 9109
       },
       "reference-hill-king-oral-history.md": {
-        "tokens": 3259,
-        "guideline": 19500,
-        "cap": 19500,
+        "tokens": 6709,
+        "guideline": 14000,
+        "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "technical",
+        "type": "text",
         "sections": 4,
-        "budget": 8122
+        "budget": 6300
       },
       "reference-saller-editorial-relations.md": {
-        "tokens": 5016,
+        "tokens": 8146,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

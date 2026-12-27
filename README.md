@@ -204,7 +204,7 @@ The [edition review](fidelity-ledger/edition-review-2026-12-27/README.md) covers
 
 The interview records distinguish confirmed readings from contextual repairs. [Interview 417 examples](fidelity-ledger/interview-417-additions.md) · [Review states](fidelity-ledger/interview-417-user-review.md)
 
-The [package inventory](fidelity-ledger/published-layout.json) identifies three book references and one separate collection of observations. The [repository checker](fidelity-ledger/validate_repository.py) verifies the discovery link, file paths, attribution and consecutive entry numbers. The [edition checks](fidelity-ledger/edition-review-2026-12-27/repository-checks.json) cover the published files.
+The [package inventory](fidelity-ledger/published-layout.json) identifies three book references and one separate collection of observations. The [repository checker](fidelity-ledger/validate_repository.py) verifies the discovery link, file paths, attribution and consecutive entry numbers. The [current repository report](fidelity-ledger/repository-validation.json) covers the 270 numbered entries and the hashes of all five working files. The [library report](fidelity-ledger/validation.json) lists the three book sizes and measures the speaker table separately. Entries 240–244 record confirmed readings from interview 419. Entries 245–270 include editorial inferences and open questions. A confirmed name need not settle the surrounding words.
 
 ### Acceptance tests
 
