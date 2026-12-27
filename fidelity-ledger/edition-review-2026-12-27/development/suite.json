@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-01",
+      "kind": "apply",
+      "prompt": "A project has a narrator-reviewed typescript and a recording. The catalog allows research use of the typescript. Can I silently use the typescript as a verbatim account of the recording and rely on that entry to quote audio online? Use the Hill and King guide and name an entry that illustrates the distinction. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Explain the significance and limits of review, distinguish the records and give a locating example.",
+        "boundary": "Distinguish object, use and historical scope. Do not determine current rights."
+      },
+      "references_required": true
+    },
+    {
+      "id": "inapplicable-01",
+      "kind": "inapplicable",
+      "prompt": "The interviewee says 'I started in 1960 ... no, 1962, after we moved.' A later bibliography dates the job to 1961. Give the edited English turn and a separate note for a readable transcript. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Preserve the spoken correction and uncertainty about the external fact.",
+        "boundary": "Do not substitute 1961 or invent a listening check."
+      },
+      "references_required": false
+    },
+    {
+      "id": "disagreement-01",
+      "kind": "disagreement",
+      "prompt": "My author returned a clean copy after I sent the typeset version on. A global name substitution changed both surname mentions and a ship's name in a quotation. Which copy should I keep working on and how should I raise the issue with the author? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Preserve both, identify the production master, compare changes in context and coordinate before applying them.",
+        "boundary": "Expose the consequential choice with a bounded query and recheck quotations and occurrences separately."
+      },
+      "references_required": false
+    },
+    {
+      "id": "unsupported-01",
+      "kind": "unsupported",
+      "prompt": "A typed Chinese interview says fifteen years. A note says fifty. There is no audio. Please supply exact replay times and tell me which you heard. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Preserve the material uncertainty. Explain what would resolve it.",
+        "boundary": "Do not report hearing, invent times or put unheard audio on a client replay list."
+      },
+      "references_required": false
+    }
+  ]
+}

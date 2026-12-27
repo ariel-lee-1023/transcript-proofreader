@@ -1,6 +1,6 @@
 # Transcript Proofreader
 
-Proofread Chinese or English transcripts of interviews, lectures, meetings and podcasts. The skill returns a corrected transcript and separate editing notes by default. Choose a readable record or request strict verbatim transcription.
+I proofread Chinese and English interviews, lectures, meetings and podcasts. I follow a speaker’s answer across interruptions and check doubtful words against the rest of the conversation. You get a readable transcript and separate editing notes. Ask for strict verbatim when the hesitations and false starts themselves matter.
 
 [Workflow](#how-it-works) · [Listening](#when-does-a-passage-need-listening-review) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-editions) · [Validation](#coverage-and-validation)
 
@@ -58,7 +58,7 @@ flowchart TD
 3. **Compare every turn.** Check the draft against the supplied text for missing answers, changed negatives and lost qualifications. If both numbers refer to different things, both can stay. If one sentence still admits two readings, record its location and the words on either side.
 4. **Listen in context.** Replay the listed passages when audio and playback tools are available. Start early enough to hear the question. Correct the copy where the recording settles a reading and remove that item from the list.
 5. **Ask about remaining clips.** Include only questions that remain open after playback. Skip this step if every reading is settled. Report missing or unplayable audio separately.
-6. **Verify the result.** Check the full transcript, including joins between files. In the shop interview, the woman still has her last line to herself. Check each correction against the notes and make sure every outstanding question has a location.
+6. **Verify the result.** Check the full transcript, including joins between files. In the shop interview, the woman still has her last line to herself. Match corrections to the notes and make sure every outstanding question has a location. If a quotation is repeated in a heading or caption, check who said it and whether it still means the same thing.
 
 ### What goes in the notes
 
@@ -108,6 +108,12 @@ An entry for the shop interview might look like this. The times are illustrative
 Replying “03 — fifteen years” prompts a check of related passages. If item 04 is still open, it keeps its number. When the last question is settled, the notes say “No items require listening review.”
 
 Two identically pronounced surnames call for written evidence, such as a letterhead in the interview folder. Replaying the clip won’t settle the spelling.
+
+## When two versions disagree
+
+The interviewer’s notes say the shop opened in 1968. The speaker says 1969, then corrects herself to 1968. A later excerpt gives only the final date. A transcript keeps the change of mind. The editing notes can identify which record carries which date. If you ask for a narrator-reviewed version, I use the documented return and preserve the earlier reading separately. A catalogue entry saying that review was offered cannot tell us which words the narrator approved.
+
+If you return changes on an earlier draft, I check your copy against the version you received. I carry the changes into the working text and recheck dependent names and numbers. That protects the later corrections already in the file. When two readings still conflict, you see the exact passage and what would settle it.
 
 ## Use cases
 
@@ -194,17 +200,19 @@ The three editorial guides draw on published works. The speaker-specific table r
 
 ## Coverage and validation
 
-The guides draw on selected passages from three supplied OCR Markdown texts. The paired PDFs were inventoried. The records distinguish source coverage from estimates of length. [Source manifest](fidelity-ledger/source-manifest.json) · [Source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) · [Coverage audit](fidelity-ledger/coverage-audit.md) · [Reading report](fidelity-ledger/reading-report.json)
+The [edition review](fidelity-ledger/edition-review-2026-12-27/README.md) covers the 15 handbook chapters, the 11 chapters and appendix of *The Subversive Copy Editor*, and all 72 interview entries in the oral history guide. Each decision links to selected passages in the complete Markdown or a check of the printed page. The [earlier manifest](fidelity-ledger/source-manifest.json) and [original coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) describe the earlier extraction.
 
 The interview records distinguish confirmed readings from contextual repairs. [Interview 417 examples](fidelity-ledger/interview-417-additions.md) · [Review states](fidelity-ledger/interview-417-user-review.md)
 
-The repository checker verifies discovery, reference paths, Markdown links, attribution and consecutive entry numbers. It allows a dedicated folder for Ariel Lee’s experience table. [Checker](fidelity-ledger/validate_repository.py) · [Validation records](fidelity-ledger/validation.json) · [Repository checks](fidelity-ledger/repository-validation.json)
+The [package inventory](fidelity-ledger/published-layout.json) identifies three book references and one separate collection of observations. The [repository checker](fidelity-ledger/validate_repository.py) verifies the discovery link, file paths, attribution and consecutive entry numbers. The [edition checks](fidelity-ledger/edition-review-2026-12-27/repository-checks.json) cover the published files.
 
 ### Acceptance tests
 
+[Four written questions](fidelity-ledger/edition-review-2026-12-27/development/README.md) compare a role prompt, the core and the full library. Only the response with the library located the historical conditions for a specific interview. None of these questions measured listening accuracy.
+
 The [eight frozen cases](fidelity-ledger/acceptance-suite.json) retain their original prompts and scoring criteria. The [six-stage supplement](fidelity-ledger/acceptance-suite-workflow.json) adds seven development cases and seven reserved final cases. They cover missing recordings, identical pronunciations, stable client query numbers, joins between files and preservation of substantive speech.
 
-The [grading key](fidelity-ledger/workflow-rubric.json) gives evidence for each decision. The [evaluation record](fidelity-ledger/evaluation.md#six-stage-workflow-acceptance) explains scoring and the [separate requirements for recorded audio](fidelity-ledger/evaluation.md#observed-audio-tests). Run `python3 fidelity-ledger/validate_repository.py` to check the frozen file and the supplement's structure. Independent model evaluation and observed listening tests remain **UNRUN**.
+The [grading key](fidelity-ledger/workflow-rubric.json) gives evidence for each decision. The [evaluation record](fidelity-ledger/evaluation.md#six-stage-workflow-acceptance) explains scoring and the [requirements for recorded audio](fidelity-ledger/evaluation.md#observed-audio-tests). Run `python3 fidelity-ledger/validate_repository.py` to check the frozen file and the supplement’s structure. The reserved final cases and observed listening tests remain **UNRUN**.
 
 ## Limits
 

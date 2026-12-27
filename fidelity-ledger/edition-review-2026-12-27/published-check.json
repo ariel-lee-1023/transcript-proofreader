@@ -1,0 +1,90 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/transcript-proofreader",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "guides": {},
+      "tables": {
+        "ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": 18037
+      },
+      "aliases": {},
+      "support": [],
+      "master_body_tokens": 4175,
+      "master_budget": 3875,
+      "master_capabilities": 7,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-einsohn-copyediting.md": {
+          "tokens": 9486,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        },
+        "reference-hill-king-oral-history.md": {
+          "tokens": 6709,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 4,
+          "budget": 6300
+        },
+        "reference-saller-editorial-relations.md": {
+          "tokens": 8146,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        }
+      },
+      "books": 3
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 4,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "f48c0f4116c4e8a2b6988b21c3bf96c556f40983335437981f8d903f24dad02c",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+    "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3",
+    "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+    "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+    "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb"
+  }
+}

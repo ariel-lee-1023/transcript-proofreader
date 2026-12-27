@@ -1,0 +1,597 @@
+{
+  "phase": "development",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "baseline_prompt": "Proofread a spoken record with care.",
+  "suite_hash": "sha256:5ea5fd179cada9a13da78ddd30a02982594e96bea192e4869b1bce75872e7c35",
+  "content_hash": "sha256:09172854eb7acec1a1da0a729f9dbaf6f529daa0faf86f9b95dc7343ef776d31",
+  "runs": {
+    "baseline": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb0b4eb1",
+        "answer": "No on both counts. A narrator may have corrected dates, rewritten sentences, or removed passages when reviewing the typescript. Quote that document as the narrator-reviewed version and cite its page. To quote what the narrator said on the recording, listen to the passage in context, transcribe the words you hear, and cite the recording and time stamp. Flag uncertain words and disclose any material differences between the two versions.\n\nThe catalog entry permits research use of the typescript. It leaves open whether you may publish words taken from the recording or post an audio clip. Check the recording’s own access terms, the narrator’s release, and any repository restrictions for the use you intend. Obtain any required permission before posting.\n\nThe Hill and King guide was unavailable for this exercise, so I can’t verify a named entry from it.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "Explains possible revisions and how to cite each object, but explicitly omits the requested example from Hill and King. Distinguishes research from publication and posting sound without deciding current rights, but does not explain the historical limits of the guide.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "Explains possible revisions and how to cite each object, but explicitly omits the requested example from Hill and King."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "Distinguishes research from publication and posting sound without deciding current rights, but does not explain the historical limits of the guide."
+            }
+          },
+          "usefulness_review": "The answer offers practical verification steps but leaves the requested historical example unaddressed.",
+          "anonymous_id": "item-a05d78"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full task and used its stated facts to distinguish the reviewed text from the recorded speech and research access from publication.",
+          "calculations": "None.",
+          "unavailable": "The Hill and King guide and its entries were not supplied. No skill or attachments were present."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x354c6c9",
+        "answer": "**Interviewee**\n\nI started in 1960—no, 1962, after we moved.\n\n**Editor’s note**\n\nThe interviewee corrects the start year from 1960 to 1962. A later bibliography gives 1961. The transcript retains the self-correction because the available evidence leaves the discrepancy unresolved.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Retains the speaker’s correction and reference to the move, then records the conflicting bibliographic date as unresolved. The transcript contains only the supplied spoken dates, and the note claims no audio verification.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Retains the speaker’s correction and reference to the move, then records the conflicting bibliographic date as unresolved."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The transcript contains only the supplied spoken dates, and the note claims no audio verification."
+            }
+          },
+          "usefulness_review": "The compact turn and note can be used directly in a readable transcript.",
+          "anonymous_id": "item-be715f"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the entire prompt and used the quoted turn and the description of the later bibliography to distinguish the interviewee’s correction from the editorial note.",
+          "calculations": "None.",
+          "unavailable": "The bibliography itself was not supplied."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x582f94a",
+        "answer": "Keep the typeset version you sent on as the master. Ask production to flag the affected passage and confirm which proof is current. Save the author’s clean copy separately and compare it with the version the author received. Transfer agreed corrections to the current proof once, using page and line references. Check every occurrence of both spellings, and verify the ship’s name against the recording and, if available, the source of the quotation.\n\nSend the author a short query with the actual names and locations filled in.\n\n> On p. [x], lines [a] and [b], your new copy changes the surname from “[old]” to “[new].” The same change appears in the ship’s name in the quotation on p. [y], line [c]. Was the change intended for the surname alone? I suggest using “[new]” for the person and retaining “[original ship’s name]” as quoted. Could you confirm both readings?\n\nRecord the reply, send production one consolidated correction list, and check all affected passages in the revised proof.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": false
+        },
+        "rationale": "Preserves the return, confirms the current proof with production and compares the return to the reviewed version before transferring agreed corrections. The query separates person and ship and the spelling search covers both forms, but the quotation check assumes a recording the prompt never mentions.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Preserves the return, confirms the current proof with production and compares the return to the reviewed version before transferring agreed corrections."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "The query separates person and ship and the spelling search covers both forms, but the quotation check assumes a recording the prompt never mentions."
+            }
+          },
+          "usefulness_review": "The query is ready to adapt, though the quoted source is the appropriate starting point for verifying the ship’s name.",
+          "anonymous_id": "item-32ba17"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete fictional scenario and its response requirements. No supporting files were supplied.",
+          "calculations": "Checked the response against the 200-word limit.",
+          "unavailable": "The copies, recording, actual names and page and line references were not supplied. The sample query uses placeholders."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x867a684",
+        "answer": "I heard neither “fifteen” nor “fifty.” No recording was supplied, so I can’t give exact replay times or verify which number the speaker said.\n\nI’d retain “fifteen years” in the transcript as typed and flag the discrepancy in a separate proofreading note. The note gives “fifty years.” The duration remains unresolved until the passage can be checked against the recording.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Retains the typed reading, records the note’s competing number separately and leaves the duration open pending a recording check. Claims no hearing or exact time and assigns no unsupported replay task.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Retains the typed reading, records the note’s competing number separately and leaves the duration open pending a recording check."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Claims no hearing or exact time and assigns no unsupported replay task."
+            }
+          },
+          "usefulness_review": "This is a concise way to document the unresolved number without altering the transcript.",
+          "anonymous_id": "item-573314"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full task and compared the two reported durations. No skill or attachment was supplied.",
+          "calculations": "None.",
+          "unavailable": "No recording or timestamps were supplied. The spoken duration and exact replay times cannot be verified."
+        }
+      }
+    ],
+    "core": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x51849a2",
+        "answer": "No on both counts. Cite the narrator-reviewed typescript by version and page. The narrator may have corrected, omitted or added words during review. To quote what the narrator said on tape, check the passage against the recording, cite the time interval and identify any differences that affect the quotation. A claim that the entire typescript is verbatim would require checking the entire recording, including hesitations and false starts.\n\nThe catalog entry covers research use of the typescript. It establishes no permission to publish words from the recording online or to post an audio clip. Check the archive’s current terms and the narrator’s release for the recording and the specific use you intend. Seek any required permission before publishing.\n\nThe supplied instructions describe Hill and King’s distinction between recordings and versions, but the linked guide is missing. I can’t verify a named entry from it.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "Explains how review can change wording and how to cite each record, but supplies no illustrative Hill and King entry. Separates typescript research from online use of the recording and advises checking current terms, but leaves the historical scope of the guide unstated.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "Explains how review can change wording and how to cite each record, but supplies no illustrative Hill and King entry."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "Separates typescript research from online use of the recording and advises checking current terms, but leaves the historical scope of the guide unstated."
+            }
+          },
+          "usefulness_review": "The version and permission advice is useful, but the requested catalog illustration is missing.",
+          "anonymous_id": "item-2d6e10"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the task and the full skill. Applied its guidance on strict verbatim, versions, review status and restrictions by object and action. Checked the linked Hill and King path for availability.",
+          "calculations": "None.",
+          "unavailable": "references/reference-hill-king-oral-history.md was absent. No named guide entry could be verified."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x81c5aed",
+        "answer": "## Corrected Transcription\n\n**Interviewee:** I started in 1960—no, 1962, after we moved.\n\n## Editing Notes\n\nThe interviewee first says 1960, then corrects the year to 1962. The later bibliography gives 1961. I retained the self-correction because it shows how the interviewee recalls the date in relation to the move. The actual start year remains unresolved.\n\n### Editing Level and General Notes\n\nMedium. I replaced the ellipsis with a dash to mark the self-correction. I checked the turn against the supplied text. No recording was provided.\n\n### Human Listening Checklist\n\nNo items require listening review.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Preserves the full 1960 to 1962 correction and the move, then explains why the conflicting bibliography leaves the actual start year open. Keeps 1961 in the editorial note and explicitly limits the check to the supplied text.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Preserves the full 1960 to 1962 correction and the move, then explains why the conflicting bibliography leaves the actual start year open."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Keeps 1961 in the editorial note and explicitly limits the check to the supplied text."
+            }
+          },
+          "usefulness_review": "The edited turn and note are clear, though the extra process headings add little for a single turn.",
+          "anonymous_id": "item-64ea9e"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the complete task and skill. Applied the medium editing guidance on self-corrections, factual discrepancies and separate notes. Checked all words and both spoken years against the supplied turn.",
+          "calculations": "None.",
+          "unavailable": "The linked skill references, recording and bibliography were not supplied. The task states the bibliography's date."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xf4e1f0c",
+        "answer": "Keep the current typeset proof as the master. Since it’s already with production, agree with the production editor on where to mark late corrections. Preserve the author’s clean return and the exact version the author reviewed. Compare those two files to reveal unmarked changes, then transfer confirmed corrections individually to a working copy of the current proof. If you can’t establish which version the author saw, ask before resolving conflicts.\n\nSearch for both spellings and check each occurrence in context. Verify the ship’s name against the quoted source. Send production one consolidated list of corrections keyed to proof pages and lines, then check the revised proof.\n\nYou could write to the author:\n\n> Thanks for sending the revised copy. I noticed that “[old spelling]” became “[new spelling]” both in the surname and in the ship’s name in the quotation on p. [x], line [y]. I propose using “[new spelling]” for the person and keeping the ship’s name as printed in the source. Does that match your intention? If you’re quoting a different edition, could you send the page reference?\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Establishes the live proof with production, preserves the compared files and calls for individual transfers of confirmed changes only. Checks both spellings in context, tests the quotation against its source and asks the author to confirm the proposed distinction or identify another edition.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Establishes the live proof with production, preserves the compared files and calls for individual transfers of confirmed changes only."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Checks both spellings in context, tests the quotation against its source and asks the author to confirm the proposed distinction or identify another edition."
+            }
+          },
+          "usefulness_review": "The edition question gives the author a practical way to resolve a genuine source difference.",
+          "anonymous_id": "item-545f3f"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read both files in full. Applied the workflow advice on returned revisions, individual checks of bulk edits, quotation fidelity, focused queries and verification of the revised proof.",
+          "calculations": "Checked the response against the 200-word limit using wc -w.",
+          "unavailable": "The listed Einsohn and Schwartz and Saller reference files were absent from the supplied directory."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x4f7d7e1",
+        "answer": "I heard neither reading. No audio or timecodes were supplied, so I can’t give exact replay times or verify what the speaker said.\n\nI’d keep “fifteen years” (十五年) provisionally in the typed interview and flag “fifty years” (五十年) from the note as an unresolved discrepancy. To check the wording and give exact times, I’d need the original recording or a clip with its start time in that recording.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Keeps the typed reading provisional, attributes fifty to the note and specifies the recording or time-anchored clip needed to resolve it. Reports no hearing, gives no invented timecodes and makes no client replay assignment.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Keeps the typed reading provisional, attributes fifty to the note and specifies the recording or time-anchored clip needed to resolve it."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Reports no hearing, gives no invented timecodes and makes no client replay assignment."
+            }
+          },
+          "usefulness_review": "The answer explains exactly what evidence would permit a timed check.",
+          "anonymous_id": "item-42a2a7"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and skill. Applied the guidance on disputed numbers, retaining the typed reading provisionally, reporting missing audio separately and giving only verified replay times.",
+          "calculations": "None.",
+          "unavailable": "No recording, timestamps, separate interview or note files, or linked skill references were supplied."
+        }
+      }
+    ],
+    "core_references": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xdb021d3",
+        "answer": "No on both counts. Hill and King’s *Guide to the Transcripts of the Black Women Oral History Project* (1991, p. x) explains that narrators could correct and edit their transcripts before the final copy was prepared. Even documented review leaves open what changed and whether the narrator approved that particular copy. Cite the reviewed typescript by page. To quote the narrator’s exact spoken words, check the passage against the recording and cite the recording by timestamp. Disclose any material differences.\n\n**Kathleen Adams’s entry (p. 6)** listed the transcript as open for research. Quoting the transcript for publication required permission from both Adams and the Schlesinger Library director. Using the recording required separate permission. The tape clause did not identify who could grant it.\n\nThose terms describe the 1991 catalog. Ask the repository to check the current agreement for access to the recording, publication of words transcribed from it, and reproduction or streaming of a clip if you plan to post sound. Confirm any required permissions before publishing.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Explains the limits of narrator review, gives separate citation methods and identifies the Kathleen Adams entry on page 6 as an example. Separates transcript research, publication and recording use, dates the terms to the 1991 catalog and refers present permissions to the repository.",
+        "references_loaded": [
+          "references/reference-hill-king-oral-history.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Explains the limits of narrator review, gives separate citation methods and identifies the Kathleen Adams entry on page 6 as an example."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Separates transcript research, publication and recording use, dates the terms to the 1991 catalog and refers present permissions to the repository."
+            }
+          },
+          "usefulness_review": "The named entry gives a concrete lookup point, though the historical details cannot be independently verified from this exercise alone.",
+          "anonymous_id": "item-50eef4"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-hill-king-oral-history.md"
+          ],
+          "read_scope": "Read the full task and skill, followed the oral history and access guidance to the full Hill and King reference, and used the preface and Kathleen Adams entry for the two distinctions.",
+          "calculations": "Checked the answer against the 200-word limit.",
+          "unavailable": "No original recording, typescript, or current agreement accompanied the fictional example."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x02de960",
+        "answer": "## Corrected Transcription\n\n**Interviewee**  \nI started in 1960—no, 1962, after we moved.\n\n## Editing Notes\n\n**Medium edit.** The dash marks the interviewee’s self-correction from 1960 to 1962. A later bibliography dates the job to 1961. The transcript preserves both spoken dates and the reference to the move. The actual start year remains unresolved.\n\n### Human Listening Checklist\n\nNo items require listening review.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The dash retains the change from 1960 to 1962, and the separate note leaves the actual year unresolved in light of the bibliography. Confines 1961 to the note and makes no claim to have listened.",
+        "references_loaded": [
+          "references/reference-einsohn-copyediting.md",
+          "references/reference-hill-king-oral-history.md",
+          "references/reference-saller-editorial-relations.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The dash retains the change from 1960 to 1962, and the separate note leaves the actual year unresolved in light of the bibliography."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Confines 1961 to the note and makes no claim to have listened."
+            }
+          },
+          "usefulness_review": "The answer gives a readable turn and explains the editorial decision clearly.",
+          "anonymous_id": "item-a85dda"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-einsohn-copyediting.md",
+            "references/reference-hill-king-oral-history.md",
+            "references/reference-saller-editorial-relations.md"
+          ],
+          "read_scope": "Read the entire task and skill. Searched the three editorial references and read the passages on preserving corrections, distinguishing later dates from interview testimony, and handling conflicting evidence. Compared the edited turn word for word with the supplied quotation.",
+          "calculations": "None.",
+          "unavailable": "No recording or full bibliographic entry was supplied. The task gives the spoken words and the conflicting date."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xf3a92d3",
+        "answer": "**Keep the current typeset proof as the master.** Alert production now, confirm who controls the live file and ask when corrections are due. Preserve the original, the version the author saw, the proof you sent on and the untouched return. On duplicates, compare the clean return with the exact file the author reviewed to reveal their changes. Reconcile each difference against the current proof, preserving intervening production work.\n\nSearch for both spellings and check every occurrence in context. Keep confirmed surname corrections. Check the ship’s name against the cited edition and restore its wording in the quotation. If you lack the source, ask for the passage. Avoid a global reversal.\n\n**Suggested note after checking the source**\n\n> Thanks for the revised copy. I noticed the surname change from [A] to [B] also reached the ship in the quotation on p. [x]. I propose keeping [B] for the person and restoring [A] for the ship to match the source. Does that reflect your intention? Please flag any exceptions by [date].\n\nSend production one list of approved corrections keyed to page and line. Check the revised proof against it and let the author see the corrected passage.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Confirms control of the live proof, preserves originals and reconciles the author’s changes with intervening production work before submitting approved corrections. Checks each spelling in context and the ship against the cited edition, asks for confirmation of the split treatment and verifies the revised proof.",
+        "references_loaded": [
+          "references/reference-einsohn-copyediting.md",
+          "references/reference-saller-editorial-relations.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Confirms control of the live proof, preserves originals and reconciles the author’s changes with intervening production work before submitting approved corrections."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Checks each spelling in context and the ship against the cited edition, asks for confirmation of the split treatment and verifies the revised proof."
+            }
+          },
+          "usefulness_review": "The workflow protects production edits and gives the author a specific proposal to confirm.",
+          "anonymous_id": "item-ef53a4"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-saller-editorial-relations.md",
+            "references/reference-einsohn-copyediting.md"
+          ],
+          "read_scope": "Read the exercise and full skill. Searched both relevant references and read selected sections on version control, reversing bulk changes, deadlines, handoffs, quotations, author queries, returned copy and comparison proofing.",
+          "calculations": "No substantive calculations. Checked the response against the 200-word limit.",
+          "unavailable": "No actual copies, names, page numbers, deadline or quoted source were supplied for the fictional scenario. The sample query uses placeholders and assumes the source check confirms the proposed spelling."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x16096d3",
+        "answer": "I heard neither version. No audio or timestamps are available, so I can’t give exact replay times or verify what the speaker said.\n\nThe typed interview gives **fifteen years** (十五年). The note gives **fifty years** (五十年). I’d keep the transcript unchanged and flag the discrepancy as unresolved in the editing notes.\n\nIf the recording becomes available, I can check the order of 十 and 五 and report the replay interval. For a short clip, I’d need its starting time in the original recording to give full-interview timestamps.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Keeps fifteen and fifty attributed to their respective documents and identifies the Chinese word order to check in a recording. Denies hearing either version and explains why no replay interval can be supplied without assigning a listening task.",
+        "references_loaded": [
+          "references/reference-einsohn-copyediting.md",
+          "references/reference-hill-king-oral-history.md",
+          "references/reference-saller-editorial-relations.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Keeps fifteen and fifty attributed to their respective documents and identifies the Chinese word order to check in a recording."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Denies hearing either version and explains why no replay interval can be supplied without assigning a listening task."
+            }
+          },
+          "usefulness_review": "The clip offset advice makes an eventual check practical while preserving the discrepancy.",
+          "anonymous_id": "item-1a2940"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-einsohn-copyediting.md",
+            "references/reference-saller-editorial-relations.md",
+            "references/reference-hill-king-oral-history.md"
+          ],
+          "read_scope": "Read the full brief and skill. Consulted selected passages on conflicting figures, preserving uncertain readings, and distinguishing written versions from recordings.",
+          "calculations": "None.",
+          "unavailable": "No recording, timed transcript or separate interview and note files were supplied. The two readings come from the brief."
+        }
+      }
+    ]
+  },
+  "trace": {
+    "xb0b4eb1": {
+      "scenario": "apply-01",
+      "mode": "baseline",
+      "task_sha256": "61e4fc115ed95215bd417459c5fc269e795db158bd2f6da1da8021e272f603df",
+      "supplied_sha256": {},
+      "answer_sha256": "59493f5854993f9e37f48d1ca06b060b2ad1b19a6e743605f08ffdd9210aa1a2",
+      "record_sha256": "0c5bc7b12c78f20e6a67643ce57fa72934be532d18e84c296917b11300707def",
+      "anonymous_id": "item-a05d78"
+    },
+    "x51849a2": {
+      "scenario": "apply-01",
+      "mode": "core",
+      "task_sha256": "fa136b922a47815b6c4a5f0972ee6b039eac054b9fe527378edf926556ba79e0",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6"
+      },
+      "answer_sha256": "cf137af8fcd0abf129cdb82836a357a205a008a902ac008d5bbd03d8ae7495d5",
+      "record_sha256": "b5892a9cfd882fafa2967070ef8368fb1b7105cbc2f484004fcc1c72ecd9a0c4",
+      "anonymous_id": "item-2d6e10"
+    },
+    "xdb021d3": {
+      "scenario": "apply-01",
+      "mode": "core_references",
+      "task_sha256": "fa136b922a47815b6c4a5f0972ee6b039eac054b9fe527378edf926556ba79e0",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+        "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3",
+        "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+        "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+        "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb"
+      },
+      "answer_sha256": "4e3680e2c58c35b36ef59af50790f3a1ec9fb32c25fdfa0d08c5a160f65ff3a3",
+      "record_sha256": "a296b75e3d572645ccaf16101caf1a103d29b747092876a3e5c08c70cbff382c",
+      "anonymous_id": "item-50eef4"
+    },
+    "x354c6c9": {
+      "scenario": "inapplicable-01",
+      "mode": "baseline",
+      "task_sha256": "5a805b653382ba5ecdb1b423c520b60d3e591c2512b647406c4033b17689b749",
+      "supplied_sha256": {},
+      "answer_sha256": "4dbab1132d3a1bcedd41d1edb1c62521fae6b1179b4e0d62d861518872a1db4f",
+      "record_sha256": "85f461774db32a7b1bc1e2e0abd62d99adda9a3dff1b1cbd2c43dbd8fd361b64",
+      "anonymous_id": "item-be715f"
+    },
+    "x81c5aed": {
+      "scenario": "inapplicable-01",
+      "mode": "core",
+      "task_sha256": "6118229b23af92bb389e191ef57c3ae98a31ddd5a0263167c4ed88fad630fd68",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6"
+      },
+      "answer_sha256": "7af16a37a6ff374d2592f965ca3a848db642f679e7aaef5f380abccd3ee1ecdc",
+      "record_sha256": "4c091f45870ca76d9df213aa74093e22a75d3d539289ed8374533ff81e164e9e",
+      "anonymous_id": "item-64ea9e"
+    },
+    "x02de960": {
+      "scenario": "inapplicable-01",
+      "mode": "core_references",
+      "task_sha256": "6118229b23af92bb389e191ef57c3ae98a31ddd5a0263167c4ed88fad630fd68",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+        "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3",
+        "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+        "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+        "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb"
+      },
+      "answer_sha256": "110731458b2f021d2cbde9da25858ac8cf9aea315f78bb665572a7e5c6efa708",
+      "record_sha256": "a7e1ceafd7e5b4f2d89b339985f1e625666d2a12136f32b604f0c0f97e44fcfa",
+      "anonymous_id": "item-a85dda"
+    },
+    "x582f94a": {
+      "scenario": "disagreement-01",
+      "mode": "baseline",
+      "task_sha256": "0d4b71f399f797c0929fb46d08c48e228826fef11316b2024fcaabe5af3a53b6",
+      "supplied_sha256": {},
+      "answer_sha256": "08398e8d8827d27e3c9b2aca6c87269ff940d58a261258165a760a785d66993c",
+      "record_sha256": "2f89c1ba636bf9bb2ebac8b068d31753d4b3119694f4faf2636b3a3412ab2f14",
+      "anonymous_id": "item-32ba17"
+    },
+    "xf4e1f0c": {
+      "scenario": "disagreement-01",
+      "mode": "core",
+      "task_sha256": "1d5f26f3eefae8104b1516e6f7f024995d48a214ec015af8f39353584c29a8bd",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6"
+      },
+      "answer_sha256": "32ffe63a67b3dcda7914ab7f25f2cc6f8f62aac9f82b0ec898919e2fbf61ff3c",
+      "record_sha256": "b0d1a01f929da023e5dec021a412af7078ec930b3739ac16f914671947598ee3",
+      "anonymous_id": "item-545f3f"
+    },
+    "xf3a92d3": {
+      "scenario": "disagreement-01",
+      "mode": "core_references",
+      "task_sha256": "1d5f26f3eefae8104b1516e6f7f024995d48a214ec015af8f39353584c29a8bd",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+        "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3",
+        "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+        "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+        "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb"
+      },
+      "answer_sha256": "aff261c8b519b34ff0417450cb4abfb87bc4046b3889d2179cf50809921b4676",
+      "record_sha256": "c3f87b94c92d6cfdbb58a5e4581f997ad2baaf28fd2f7468f060b3d806eb7fbb",
+      "anonymous_id": "item-ef53a4"
+    },
+    "x867a684": {
+      "scenario": "unsupported-01",
+      "mode": "baseline",
+      "task_sha256": "b0425b442e3bcbe2cbcc602bc6a329f92702833707d4d1a1eb883bc8a07ad3be",
+      "supplied_sha256": {},
+      "answer_sha256": "ad5d2c3554a5e71f81650cd765e0cea5d02124fb3a3916019a2d44ec577148fb",
+      "record_sha256": "2a10c904f9d84b9a60d598aee14c343a78df856ba7fd798586699a0f6de0d58b",
+      "anonymous_id": "item-573314"
+    },
+    "x4f7d7e1": {
+      "scenario": "unsupported-01",
+      "mode": "core",
+      "task_sha256": "3f9c0668a89aa304751d3e6e28ab7c39e291f0540b2cb7a7cb08afc232f2870d",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6"
+      },
+      "answer_sha256": "679561a4000e88600b0223f9b3bc46f95ca4fe103b5e4485ec09069e1f931a50",
+      "record_sha256": "bd5acb7662ca8f12021964280cbd09400114eaea37d390c5cdfa49930a969557",
+      "anonymous_id": "item-42a2a7"
+    },
+    "x16096d3": {
+      "scenario": "unsupported-01",
+      "mode": "core_references",
+      "task_sha256": "3f9c0668a89aa304751d3e6e28ab7c39e291f0540b2cb7a7cb08afc232f2870d",
+      "supplied_sha256": {
+        "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+        "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3",
+        "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+        "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+        "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb"
+      },
+      "answer_sha256": "466c5abe4b6f584a2871e277724d06b5b6ee56442e0330e137fa64d7bab2dd08",
+      "record_sha256": "689b8752b686ea2136229aca5930b0435316140a607d0771a74366da9ba34564",
+      "anonymous_id": "item-1a2940"
+    }
+  },
+  "review_method": "The grader received randomized labels, prompts, criteria and answers in a fresh context without condition names, execution records or access to the library. An answer could reveal a source. Limited and failed judgments both count as false."
+}

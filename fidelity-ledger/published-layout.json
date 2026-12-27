@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "sources": [
+    "reference-einsohn-copyediting.md",
+    "reference-hill-king-oral-history.md",
+    "reference-saller-editorial-relations.md"
+  ],
+  "guides": [],
+  "aliases": {},
+  "support": [],
+  "tables": [
+    "ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md"
+  ]
+}

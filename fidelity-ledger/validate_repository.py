@@ -89,7 +89,8 @@ def check(root, book_tools=None):
     except (OSError, ValueError) as exc:
         errors.append(f'Acceptance fixtures: {exc}')
     for rel in ('SKILL.md', 'AGENTS.md', 'README.md', 'LICENSE', '.gitignore',
-                'references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md', 'fidelity-ledger/source-manifest.json'):
+                'references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md', 'fidelity-ledger/source-manifest.json',
+                'fidelity-ledger/published-layout.json'):
         if not (root / rel).is_file():
             errors.append('Missing ' + rel)
     core = (root / 'SKILL.md').read_text()
@@ -118,9 +119,10 @@ def check(root, book_tools=None):
     if "Compiled from experience by: Ariel Lee" not in companion:
         errors.append('Missing experience authorship')
     checked = []
-    for path in root.rglob('*.md'):
-        if '.git' in path.parts or '.agents' in path.parts:
-            continue
+    files = list(root.glob('*.md'))
+    for directory in ('references', 'fidelity-ledger', '.github'):
+        files.extend((root / directory).rglob('*.md'))
+    for path in files:
         # Check explicit local Markdown targets, not code paths or external URLs.
         text = re.sub(r'```.*?```', '', path.read_text(), flags=re.S)
         for target in re.findall(r'\]\(([^)]+)\)', text):
@@ -146,27 +148,19 @@ def check(root, book_tools=None):
         report['validator_sha256'] = hashlib.sha256((book_tools/'tools/validate_library.py').read_bytes()).hexdigest()
         report['upstream_raw'] = raw
         report['upstream_exit_code'] = proc.returncode
-        allowed_error = 'references/ariel-experience-based-speaker-patterns/ — references/ holds one flat reference file per book; no per-book folders'
-        allowed_warnings = set()
-        deviations = []
-        for issue in raw.get('errors', []):
-            if issue == allowed_error:
-                deviations.append(issue)
-            else:
-                errors.append('Upstream: ' + issue)
-        for issue in raw.get('warnings', []):
-            if issue in allowed_warnings:
-                deviations.append(issue)
-            else:
-                errors.append('Unresolved upstream warning: ' + issue)
-        report['accepted_user_requested_layout_deviations'] = deviations
-        report['upstream_status'] = 'user_requested_layout_exception' if deviations else 'pass'
-        if proc.returncode and not raw.get('errors'):
+        errors.extend('Upstream: ' + issue for issue in raw['errors'])
+        report['upstream_status'] = 'failed' if proc.returncode or raw['errors'] else 'pass'
+        if proc.returncode and not raw['errors']:
             errors.append('Unexplained upstream nonzero exit')
         for key, path in [('core', root/'SKILL.md'), ('references', root/'references'), ('experience', root/'references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md')]:
             scan = subprocess.run([sys.executable, str(book_tools/'tools/scan_generated_skill.py'), str(path), '--json', '--strict'], text=True, capture_output=True)
             try:
-                report['scans'][key] = json.loads(scan.stdout)
+                findings = json.loads(scan.stdout)
+                for finding in findings:
+                    source = Path(finding['file'])
+                    if source.is_absolute():
+                        finding['file'] = source.relative_to(root).as_posix()
+                report['scans'][key] = findings
             except ValueError:
                 errors.append('Invalid scan output for ' + key)
             if scan.returncode:

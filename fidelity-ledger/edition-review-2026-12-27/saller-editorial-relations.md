@@ -1,0 +1,43 @@
+# The Subversive Copy Editor — Carol Fisher Saller
+
+[Read the revised reference](../../references/reference-saller-editorial-relations.md) · [Review index](README.md) · [Passage records](reading-ledger.json)
+
+University of Chicago Press, 2009. Eleven chapters in two parts, an introduction, a short entry-to-profession appendix, acknowledgments, reading list and index. The part openers have their own entries.
+
+The earlier reference covered the three habits of judgment in depth but conflated chapters on internal and outside assignments, abbreviated the author's side of the exchange and mixed transcript policy into the account of book editing.
+
+Recovered checks for reversibility, authority over new matter, sample edits and separate working copies. Removed overbroad permission for silent global changes and separated transcript decisions from source exposition.
+
+Targeted passages across the contents, with six PDF image checks. No adjudication of later style, employment terms or modern software. The publishing examples do not decide what was spoken.
+
+## Allocation
+
+The initial body range was 7,100–9,000 estimated tokens. The body went from 4,760 to 7,910. The complete reference went from 5,016 to 8,146, within the 7,448–9,102 comparison band for 11 sections at study depth (text).
+
+Allow around 600 tokens per practical chapter plus a selective negotiation example and short rules. Restore cases, cautions on returned copy and deadlines, and differing degrees of authority. Condense career advice and older command sequences.
+
+## Decisions
+
+The evidence IDs locate the passages or page checks in the reading ledger. Entries marked excluded identify material left out of the working reference. A source can support several decisions and a single heading may develop evidence from different chapters.
+
+| Unit | Location | Evidence IDs | Decision | Finding and reason | Reference heading or reason for omission |
+| --- | --- | --- | --- | --- | --- |
+| Edition and copyright | PDF 4, 5 | Q0294, Q0295 | retained | The title, 2009 imprint and cloth and paper ISBNs match. Page numbers restart at Part One. | The Subversive Copy Editor — Carol Fisher Saller |
+| 01. Introduction | PDF 13, 14, 15, 16, 17 | Q0001, Q0002, Q0003, Q0004, Q0005, Q0006, Q0007, Q0008 | expanded | Separate appeals for a style verdict from pleas for a way to finish. Letters select for difficulty. | Two kinds of requests for help |
+| 02. Part One. Working with the Writer, for the Reader | PDF 18, 19 | Q0009, Q0010, Q0296 | compressed | The divider carries a visual heading followed by a blank verso. | The reader’s interest and the reach of an edit |
+| 03. Chapter 1. The Subversive Copy Editor | PDF 20, 21, 22, 23, 24, 25, 26, 27, 28 | Q0011, Q0012, Q0013, Q0014, Q0015, Q0016, Q0017, Q0018, Q0019, Q0020, Q0021, Q0041, Q0042, Q0043, Q0105, Q0106 | expanded | A preface at the end raises separate questions of placement and title. Keep cross-page checks after peer review. | The reader’s interest and the reach of an edit |
+| 04. Chapter 2. The Good Launch | PDF 31, 32, 33, 34, 35, 36, 37, 38, 39 | Q0022, Q0023, Q0024, Q0025, Q0026, Q0027, Q0028, Q0029, Q0030, Q0031, Q0032, Q0033, Q0034, Q0035, Q0036, Q0037, Q0038, Q0039, Q0040, Q0044, Q0045, Q0046, Q0107, Q0297 | expanded | Retain six practices. Disclosing a change by class and communicating a deadline serve different purposes. The p. 21 exchange tests willingness to check a variant. | The first exchange and the next handoff |
+| 05. Chapter 3. Working for the Reader, through the Writer Carefulness, Transparency, Flexibility | PDF 40, 41, 42, 43, 45, 46, 47 | Q0047, Q0048, Q0049, Q0050, Q0051, Q0052, Q0053, Q0054, Q0055, Q0056, Q0057, Q0058, Q0059, Q0060, Q0061, Q0062, Q0063, Q0064, Q0108, Q0109, Q0110 | corrected | Note 2 on p. 29 qualifies flexibility. The dictionary query leaves decisions to the subject specialist. No fixed sentence count for the note. | Knowledge, disclosure and discretion |
+| 06. Chapter 4. When Things Get Tough The Difficult Author | PDF 48, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59 | Q0065, Q0066, Q0067, Q0068, Q0069, Q0070, Q0071, Q0072, Q0073, Q0074, Q0075, Q0076, Q0077, Q0078, Q0079, Q0080, Q0081, Q0082, Q0083, Q0084, Q0085, Q0111, Q0112, Q0113, Q0114, Q0298 | expanded | A sample cut needs two views and two questions. Make any production override visible within the authority of the agreement. | What to do with a rejected edit |
+| 07. Chapter 5. Dear Writers A Chapter of Your Own | PDF 61, 62, 63, 64, 65, 66, 67, 68, 69, 70 | Q0086, Q0087, Q0088, Q0089, Q0090, Q0091, Q0092, Q0093, Q0094, Q0095, Q0096, Q0097, Q0098, Q0099, Q0100, Q0101, Q0102, Q0103, Q0104, Q0115, Q0116, Q0117, Q0118, Q0119 | expanded | Prior coding may swamp a comparison. New material may require expert review. Rejecting an edit can leave the problem open. | The writer’s side of the exchange |
+| 08. Part Two. Working with Your Colleagues and with Yourself | PDF 72, 74, 75 | Q0120, Q0121, Q0122, Q0123, Q0124, Q0125, Q0287, Q0288, Q0299 | expanded | Pages 57–58 make a separate argument about responsibility without control. The purported stress research is explicitly uncertain. | Where an editor creates extra work |
+| 09. Chapter 6. When Things Get Tough (the Sequel) The Dangerous Manuscript | PDF 77, 78, 79, 81, 82, 83, 84, 85, 86 | Q0126, Q0127, Q0128, Q0129, Q0130, Q0131, Q0132, Q0133, Q0134, Q0135, Q0136, Q0137, Q0138, Q0139, Q0140, Q0141, Q0142, Q0143, Q0144, Q0145, Q0146, Q0147, Q0148, Q0149, Q0150, Q0151, Q0152, Q0153, Q0154, Q0186, Q0187, Q0188, Q0189, Q0291, Q0292, Q0293, Q0300 | corrected | Tracking only a sample of quotation capitals risks losing selective reversibility. Recover three tests for intervening and four responses to tedium. | Repetition, complexity and the cost of reversal |
+| 10. Chapter 7. Know Thy Word Processor | PDF 89, 90, 91, 92, 93, 94, 96 | Q0155, Q0156, Q0157, Q0158, Q0159, Q0160, Q0161, Q0162, Q0163, Q0164, Q0165, Q0166, Q0167, Q0168, Q0169, Q0190, Q0191, Q0192, Q0193 | expanded | Keep test and live files distinct even after interruption. Internal versions share one risk of loss. | Safe use of electronic copy |
+| 11. Chapter 8. The Living Deadline | PDF 99, 100, 101, 102, 103, 104, 105, 106, 107 | Q0170, Q0171, Q0172, Q0173, Q0174, Q0175, Q0176, Q0177, Q0178, Q0179, Q0180, Q0181, Q0182, Q0183, Q0184, Q0185, Q0194, Q0195, Q0196, Q0197, Q0289, Q0290 | expanded | Four scheduling tests supplement three records. Confirm downstream availability before deferring urgent work. | Deadlines as dependencies |
+| 12. Chapter 9. That Damned Village Managing Work Relationships | PDF 110, 111, 112, 113, 114, 115, 116, 117, 118, 119 | Q0198, Q0199, Q0200, Q0201, Q0202, Q0203, Q0204, Q0205, Q0206, Q0207, Q0208, Q0209, Q0210, Q0211, Q0212, Q0213, Q0214, Q0215, Q0216, Q0217, Q0218, Q0219, Q0238, Q0239, Q0240, Q0241, Q0242 | expanded | Restore the index case. Confirm with the acquiring editor and return specific work to the person who can repair it. | Cooperation when a handoff fails |
+| 13. Chapter 10. The Freelancer’s Quandaries | PDF 121, 122, 123, 124, 125, 126, 127 | Q0220, Q0221, Q0222, Q0223, Q0224, Q0225, Q0226, Q0227, Q0228, Q0229, Q0230, Q0231, Q0232, Q0233, Q0234, Q0235, Q0236, Q0237, Q0243, Q0244, Q0245 | expanded | Distinguish routine, unusual and exceptional learning costs from the prior question of whether the operation belonged in the brief. | An outside assignment with competing obligations |
+| 14. Chapter 11. The Zen of Copyediting | PDF 128, 129, 130, 131, 132, 133 | Q0246, Q0247, Q0248, Q0249, Q0250, Q0251, Q0252, Q0253, Q0254, Q0255, Q0256, Q0257, Q0258, Q0259, Q0260, Q0261, Q0262, Q0263, Q0283, Q0284, Q0285, Q0286, Q0301 | corrected | Two overruns but the missed typing errors occurred on the second job. Separate total time and cleanup, optional work and promised review. | How much attention remains for the whole manuscript? |
+| 15. Appendix You Still Want to Be a Copy Editor Breaking In | PDF 134, 135, 136 | Q0264, Q0265, Q0266, Q0267, Q0268, Q0269, Q0270, Q0271, Q0272 | compressed | Keep the reason to proof against edited copy. Omit dated employment leads. | Learning from a proof |
+| 16. Acknowledgments | PDF 138, 139 | Q0273, Q0274, Q0275 | excluded | Acknowledgment of help adds no new procedure. | Credits |
+| 17. Further Reading | PDF 140, 141, 142, 143 | Q0276, Q0277, Q0278, Q0279 | excluded | The recommendations do not turn these titles into additional sources for the skill. | Reading list |
+| 18. Index | PDF 150, 151 | Q0280, Q0281, Q0282 | compressed | The index distinguishes silent mechanical work and the capacity to undo editing. No new procedure. | Repetition, complexity and the cost of reversal |

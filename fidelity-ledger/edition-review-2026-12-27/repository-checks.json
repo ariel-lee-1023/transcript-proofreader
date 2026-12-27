@@ -1,0 +1,168 @@
+{
+  "errors": [],
+  "checked_markdown_files": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "fidelity-ledger/coverage-audit.md",
+    "fidelity-ledger/edition-review-2026-12-27/README.md",
+    "fidelity-ledger/edition-review-2026-12-27/development/README.md",
+    "fidelity-ledger/edition-review-2026-12-27/einsohn-copyediting.md",
+    "fidelity-ledger/edition-review-2026-12-27/hill-king-oral-history.md",
+    "fidelity-ledger/edition-review-2026-12-27/saller-editorial-relations.md",
+    "fidelity-ledger/evaluation.md",
+    "fidelity-ledger/interview-417-additions.md",
+    "fidelity-ledger/interview-417-user-review.md",
+    "fidelity-ledger/source-and-coverage-ledger.md",
+    "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+    "references/reference-einsohn-copyediting.md",
+    "references/reference-hill-king-oral-history.md",
+    "references/reference-saller-editorial-relations.md"
+  ],
+  "experience_rows": 239,
+  "discovery": ".agents/skills/transcript-proofreader",
+  "runtime_sha256": {
+    "SKILL.md": "b014f31207ef2dfab7d0f228481a551386dab4c00807f360938e2cdbc081d3d6",
+    "references/reference-einsohn-copyediting.md": "d85aa1517d608cb1eddd7f17d578de6f07a22126f22a43411cf8d509540308ba",
+    "references/reference-hill-king-oral-history.md": "70999d169fc1185aeddf2ba66e4c8c00325f288d15d0a2a834e7b883775d6e71",
+    "references/reference-saller-editorial-relations.md": "26ccedc66eab2354c0c3d70ac19d9643302904e948aa5c08e9b84250255f80fb",
+    "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": "a3b21d746a843d60a91ca68ab1be5a545bed5817bdb25b25537089bca15f4fb3"
+  },
+  "upstream_status": "pass",
+  "scans": {
+    "core": [],
+    "references": [
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://www.youtube.com/watch?v=31a-Ddbp8wU&t=1885s"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://www.youtube.com/watch?v=GdeoLTGi7_0&t=570s"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/la-loi-sur-lenseignement-primaire-obligatoire-1882.html"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 38,
+        "excerpt": "https://humanrts.umn.edu/cambodia-1999.html"
+      }
+    ],
+    "experience": [
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://www.youtube.com/watch?v=31a-Ddbp8wU&t=1885s"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://www.youtube.com/watch?v=GdeoLTGi7_0&t=570s"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 33,
+        "excerpt": "https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/la-loi-sur-lenseignement-primaire-obligatoire-1882.html"
+      },
+      {
+        "severity": "LOW",
+        "rule": "external-link",
+        "why": "links off to a host the distillation did not need",
+        "file": "references/ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md",
+        "line": 38,
+        "excerpt": "https://humanrts.umn.edu/cambodia-1999.html"
+      }
+    ]
+  },
+  "behavioral_acceptance": "unrun",
+  "validator_sha256": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+  "upstream_raw": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/transcript-proofreader",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "guides": {},
+      "tables": {
+        "ariel-experience-based-speaker-patterns/liu-zhongjing-confusion-patterns.md": 18037
+      },
+      "aliases": {},
+      "support": [],
+      "master_body_tokens": 4175,
+      "master_budget": 3875,
+      "master_capabilities": 7,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-einsohn-copyediting.md": {
+          "tokens": 9486,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        },
+        "reference-hill-king-oral-history.md": {
+          "tokens": 6709,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 4,
+          "budget": 6300
+        },
+        "reference-saller-editorial-relations.md": {
+          "tokens": 8146,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        }
+      },
+      "books": 3
+    }
+  },
+  "upstream_exit_code": 0
+}
